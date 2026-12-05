@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hybrid-PQC Experiment Evidence",
+  "type": "object",
+  "required": [
+    "experiment_id",
+    "collected_at_utc",
+    "configuration",
+    "tls",
+    "validation",
+    "attack",
+    "pcap",
+    "files"
+  ],
+  "properties": {
+    "experiment_id": {
+      "type": "string"
+    },
+    "collected_at_utc": {
+      "type": "string"
+    },
+    "configuration": {
+      "type": "object",
+      "required": [
+        "mode",
+        "requested_key_exchange"
+      ]
+    },
+    "tls": {
+      "type": "object",
+      "required": [
+        "protocol",
+        "cipher_suite",
+        "handshake"
+      ]
+    },
+    "validation": {
+      "type": "object",
+      "required": [
+        "certificate_validation"
+      ]
+    },
+    "attack": {
+      "type": "object",
+      "required": [
+        "type"
+      ]
+    },
+    "pcap": {
+      "type": "object",
+      "required": [
+        "exists",
+        "size_bytes"
+      ]
+    },
+    "files": {
+      "type": "object"
+    }
+  }
+}

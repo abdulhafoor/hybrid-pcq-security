@@ -1,0 +1,111 @@
+{
+  "source": "Phase11_ML/models",
+  "model_loading": "SUCCESS",
+  "models": [
+    {
+      "filename": "best_model_feature_set_A.joblib",
+      "type": "Pipeline",
+      "feature_count": 32,
+      "classes": [
+        0,
+        1
+      ],
+      "load_status": "SUCCESS"
+    },
+    {
+      "filename": "best_model_feature_set_B.joblib",
+      "type": "Pipeline",
+      "feature_count": 29,
+      "classes": [
+        0,
+        1
+      ],
+      "load_status": "SUCCESS"
+    },
+    {
+      "filename": "best_model_feature_set_C.joblib",
+      "type": "Pipeline",
+      "feature_count": 13,
+      "classes": [
+        0,
+        1
+      ],
+      "load_status": "SUCCESS"
+    },
+    {
+      "filename": "experiment_without_algorithm_identity.joblib",
+      "type": "Pipeline",
+      "feature_count": 7,
+      "classes": [
+        0,
+        1
+      ],
+      "load_status": "SUCCESS"
+    },
+    {
+      "filename": "experiment_without_traffic_volume.joblib",
+      "type": "Pipeline",
+      "feature_count": 10,
+      "classes": [
+        0,
+        1
+      ],
+      "load_status": "SUCCESS"
+    }
+  ],
+  "primary_model": "best_model_feature_set_C.joblib",
+  "feature_importance": [
+    {
+      "feature": "e2c_total_bytes",
+      "importance": 0.646067685430658
+    },
+    {
+      "feature": "e6b_flow_duration_ms",
+      "importance": 0.20915709274540364
+    },
+    {
+      "feature": "e2_client_record_len",
+      "importance": 0.08779555766451143
+    },
+    {
+      "feature": "e1_alg_suite_mlkem768",
+      "importance": 0.05670294397124633
+    },
+    {
+      "feature": "e4_entropy_h",
+      "importance": 0.00023805810835871746
+    },
+    {
+      "feature": "e1_alg_suite_x25519",
+      "importance": 3.5739314367661776e-05
+    },
+    {
+      "feature": "e1_alg_suite_mlkem1024",
+      "importance": 2.9227654542162124e-06
+    },
+    {
+      "feature": "e8_proto_context_TLSv1.3",
+      "importance": 6.640888174581877e-17
+    },
+    {
+      "feature": "e1_alg_suite_Unknown(0x11eb)",
+      "importance": 0.0
+    },
+    {
+      "feature": "e1_alg_suite_Unknown(0x11ec)",
+      "importance": 0.0
+    },
+    {
+      "feature": "e1_alg_suite_nan",
+      "importance": 0.0
+    },
+    {
+      "feature": "e8_proto_context_TLSv1.2_or_older",
+      "importance": 0.0
+    },
+    {
+      "feature": "e3_cert_parsed",
+      "importance": -2.5426480490779832e-20
+    }
+  ]
+}

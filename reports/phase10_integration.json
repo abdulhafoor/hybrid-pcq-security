@@ -1,0 +1,1548 @@
+{
+  "phase": 10,
+  "name": "Final Integration & End-to-End Regression",
+  "generated_at_utc": "2026-11-06T17:02:02.600131+00:00",
+  "policy_version": "1.0",
+  "mode": "NON_DESTRUCTIVE_REGRESSION",
+  "overall_status": "PASS",
+  "gates": [
+    {
+      "name": "Configuration Chain",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "missing_files": [],
+        "invalid_json": [],
+        "checked_files": 13
+      }
+    },
+    {
+      "name": "Code Regression",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "python_modules": [
+          {
+            "file": "tools/collect_evidence.py",
+            "status": "PASS",
+            "stderr": ""
+          },
+          {
+            "file": "tools/orchestrator.py",
+            "status": "PASS",
+            "stderr": ""
+          },
+          {
+            "file": "attack_engine/attack_engine.py",
+            "status": "PASS",
+            "stderr": ""
+          },
+          {
+            "file": "validation_engine/validator.py",
+            "status": "PASS",
+            "stderr": ""
+          },
+          {
+            "file": "mitigation_engine/mitigation_engine.py",
+            "status": "PASS",
+            "stderr": ""
+          },
+          {
+            "file": "revalidation_engine/revalidation_engine.py",
+            "status": "PASS",
+            "stderr": ""
+          },
+          {
+            "file": "reporting_engine/reporting_engine.py",
+            "status": "PASS",
+            "stderr": ""
+          },
+          {
+            "file": "integration_engine/integration_engine.py",
+            "status": "PASS",
+            "stderr": ""
+          }
+        ],
+        "shell_scripts": [
+          {
+            "file": "experiments/run_test.sh",
+            "status": "PASS",
+            "stderr": ""
+          },
+          {
+            "file": "attack_engine/run_phase5.sh",
+            "status": "PASS",
+            "stderr": ""
+          },
+          {
+            "file": "validation_engine/run_phase6.sh",
+            "status": "PASS",
+            "stderr": ""
+          },
+          {
+            "file": "mitigation_engine/run_phase7.sh",
+            "status": "PASS",
+            "stderr": ""
+          },
+          {
+            "file": "revalidation_engine/run_phase8.sh",
+            "status": "PASS",
+            "stderr": ""
+          },
+          {
+            "file": "reporting_engine/run_phase9.sh",
+            "status": "PASS",
+            "stderr": ""
+          },
+          {
+            "file": "integration_engine/run_phase10.sh",
+            "status": "PASS",
+            "stderr": ""
+          }
+        ]
+      }
+    },
+    {
+      "name": "Baseline Regression",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "runs_tested": 3,
+        "runs_passed": 3,
+        "results": [
+          {
+            "run_id": "RUN-0007",
+            "mode": "classical",
+            "expected_kex": "X25519",
+            "observed_kex": "X25519, 253 bits",
+            "protocol": "TLSv1.3",
+            "handshake": "SUCCESS",
+            "certificate_validation": "PASS",
+            "pcap_size_bytes": 3982,
+            "status": "PASS"
+          },
+          {
+            "run_id": "RUN-0008",
+            "mode": "pqc",
+            "expected_kex": "MLKEM768",
+            "observed_kex": "MLKEM768",
+            "protocol": "TLSv1.3",
+            "handshake": "SUCCESS",
+            "certificate_validation": "PASS",
+            "pcap_size_bytes": 6182,
+            "status": "PASS"
+          },
+          {
+            "run_id": "RUN-0009",
+            "mode": "hybrid",
+            "expected_kex": "X25519MLKEM768",
+            "observed_kex": "X25519MLKEM768",
+            "protocol": "TLSv1.3",
+            "handshake": "SUCCESS",
+            "certificate_validation": "PASS",
+            "pcap_size_bytes": 6328,
+            "status": "PASS"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Orchestration Regression",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "runs_tested": 3,
+        "results": [
+          {
+            "run_id": "RUN-0010",
+            "index_entry": true,
+            "manifest_present": true,
+            "status": "PASS"
+          },
+          {
+            "run_id": "RUN-0011",
+            "index_entry": true,
+            "manifest_present": true,
+            "status": "PASS"
+          },
+          {
+            "run_id": "RUN-0012",
+            "index_entry": true,
+            "manifest_present": true,
+            "status": "PASS"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Attack Detection Regression",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "scenarios_tested": 3,
+        "scenarios_confirmed": 3,
+        "results": [
+          {
+            "run_id": "RUN-0013",
+            "scenario": "downgrade",
+            "detection": "DETECTED",
+            "policy_violation": true,
+            "validation_status": "PASS",
+            "security_decision": "CONTROLLED_VIOLATION_CONFIRMED",
+            "status": "PASS"
+          },
+          {
+            "run_id": "RUN-0014",
+            "scenario": "fallback",
+            "detection": "DETECTED",
+            "policy_violation": true,
+            "validation_status": "PASS",
+            "security_decision": "CONTROLLED_VIOLATION_CONFIRMED",
+            "status": "PASS"
+          },
+          {
+            "run_id": "RUN-0015",
+            "scenario": "negotiation",
+            "detection": "DETECTED",
+            "policy_violation": true,
+            "validation_status": "PASS",
+            "security_decision": "CONTROLLED_VIOLATION_CONFIRMED",
+            "status": "PASS"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Mitigation Regression",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "scenarios_tested": 3,
+        "scenarios_validated": 3,
+        "results": [
+          {
+            "run_id": "RUN-0013",
+            "scenario": "downgrade",
+            "action": "REJECT_NON_HYBRID",
+            "required_key_exchange": "X25519MLKEM768",
+            "connection_behavior": "REJECT_CONNECTION",
+            "status": "PASS"
+          },
+          {
+            "run_id": "RUN-0014",
+            "scenario": "fallback",
+            "action": "REJECT_NON_HYBRID",
+            "required_key_exchange": "X25519MLKEM768",
+            "connection_behavior": "REJECT_CONNECTION",
+            "status": "PASS"
+          },
+          {
+            "run_id": "RUN-0015",
+            "scenario": "negotiation",
+            "action": "REJECT_NON_HYBRID",
+            "required_key_exchange": "X25519MLKEM768",
+            "connection_behavior": "REJECT_CONNECTION",
+            "status": "PASS"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Revalidation Regression",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "scenarios_tested": 3,
+        "scenarios_effective": 3,
+        "results": [
+          {
+            "experiment_id": "REVAL-0001",
+            "scenario": "downgrade",
+            "handshake": "REJECTED",
+            "rejection_detected": true,
+            "pcap_packets": 10,
+            "mitigation_effective": true,
+            "security_decision": "MITIGATION_EFFECTIVE",
+            "status": "PASS"
+          },
+          {
+            "experiment_id": "REVAL-0002",
+            "scenario": "fallback",
+            "handshake": "REJECTED",
+            "rejection_detected": true,
+            "pcap_packets": 10,
+            "mitigation_effective": true,
+            "security_decision": "MITIGATION_EFFECTIVE",
+            "status": "PASS"
+          },
+          {
+            "experiment_id": "REVAL-0003",
+            "scenario": "negotiation",
+            "handshake": "REJECTED",
+            "rejection_detected": true,
+            "pcap_packets": 10,
+            "mitigation_effective": true,
+            "security_decision": "MITIGATION_EFFECTIVE",
+            "status": "PASS"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Phase 9 Reporting Re-Execution",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "return_code": 0,
+        "stdout_tail": "============================================================\nPHASE 9 \u2014 METRICS & REPORTING\n============================================================\n\n[1/2] Checking reporting policy...\n[PASS] Reporting policy found.\n\n[2/2] Running Metrics & Reporting Engine...\n============================================================\nPHASE 9 \u2014 METRICS & REPORTING ENGINE\n============================================================\n\nReporting Policy : Hybrid PQC Security Assurance Reporting Policy\nPolicy Version   : 1.0\n\n[1/6] Loading baseline evidence...\n[PASS] Baselines: 3/3 passed.\n\n[2/6] Loading attack evidence...\n[PASS] Attack detection: 3/3 detected.\n\n[3/6] Loading mitigation evidence...\n[PASS] Mitigation application: 3/3 applied.\n\n[4/6] Loading revalidation evidence...\n[PASS] Revalidation effectiveness: 3/3 effective.\n\n[5/6] Calculating evidence completeness...\n[PASS] Evidence completeness: 100.0%\n\n[6/6] Building cross-phase reports...\n\n============================================================\nPHASE 9 REPORTING COMPLETE\n============================================================\nBaseline success       : 100.0%\nAttack detection       : 100.0%\nMitigation application : 100.0%\nRevalidation effective  : 100.0%\nEvidence completeness  : 100.0%\nOverall status         : PASS\n\nMetrics JSON            : /home/nisayyy/hybrid-pqc-security/reports/phase9_metrics.json\nResults CSV             : /home/nisayyy/hybrid-pqc-security/reports/phase9_results.csv\nTransition Matrix       : /home/nisayyy/hybrid-pqc-security/reports/phase9_transition_matrix.csv\nSummary                 : /home/nisayyy/hybrid-pqc-security/reports/phase9_summary.txt\nMaster Index            : /home/nisayyy/hybrid-pqc-security/reports/phase9_index.json\n\n============================================================\nPHASE 9 ARTIFACTS\n============================================================\nreports/final_assurance_report.json\nreports/phase10_integration.json\nreports/phase10_integration_summary.txt\nreports/phase10_traceability_matrix.csv\nreports/phase9_index.json\nreports/phase9_metrics.json\nreports/phase9_results.csv\nreports/phase9_summary.txt\nreports/phase9_transition_matrix.csv\n\n============================================================\nPHASE 9 COMPLETE\n============================================================\n",
+        "stderr": ""
+      }
+    },
+    {
+      "name": "Reporting Regression",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "metrics": {
+          "baseline_success_rate_percent": 100.0,
+          "attack_detection_rate_percent": 100.0,
+          "mitigation_application_rate_percent": 100.0,
+          "revalidation_effectiveness_rate_percent": 100.0,
+          "evidence_completeness_percent": 100.0
+        },
+        "index_status": "PASS",
+        "metrics_status": "PASS"
+      }
+    },
+    {
+      "name": "Evidence Integrity",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "files_checked": 145,
+        "files_matching": 145,
+        "results": [
+          {
+            "path": "evidence/validation_index.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "7d8fe97fc3314fdb74cd85a0bba9aeeaa66bf488b0455b97bf412220159a9f86",
+            "actual_sha256": "7d8fe97fc3314fdb74cd85a0bba9aeeaa66bf488b0455b97bf412220159a9f86",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/index.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "e958f46681dcb0d4ae9c2b202fdb441f9710f315d42a6132c3e37ffa3b09669c",
+            "actual_sha256": "e958f46681dcb0d4ae9c2b202fdb441f9710f315d42a6132c3e37ffa3b09669c",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/orchestration_index.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "3963334f3acb21117dbdc148247af6538cb8c6348d1346811eacc2b4214642ac",
+            "actual_sha256": "3963334f3acb21117dbdc148247af6538cb8c6348d1346811eacc2b4214642ac",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0012/orchestration_manifest.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "93317966320cde833bc106d6d6ab6047665033bbd0c5a8a1e739871ca787d405",
+            "actual_sha256": "93317966320cde833bc106d6d6ab6047665033bbd0c5a8a1e739871ca787d405",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0012/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "actual_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0012/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe",
+            "actual_sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0012/result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "228a7d42a8047176b345069f57aed14c8c9a762d19852e4a83d3cdc7e8658b4b",
+            "actual_sha256": "228a7d42a8047176b345069f57aed14c8c9a762d19852e4a83d3cdc7e8658b4b",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0012/normalized_evidence.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "797f3748b44053f9bd6031831288388f48d1c7c09cea2b62f35c5316e87c871e",
+            "actual_sha256": "797f3748b44053f9bd6031831288388f48d1c7c09cea2b62f35c5316e87c871e",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0012/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "b8e7caf1b38bb7f2db780a188ddb1be497c221776b4bff3de66e4bde3761e269",
+            "actual_sha256": "b8e7caf1b38bb7f2db780a188ddb1be497c221776b4bff3de66e4bde3761e269",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0012/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "5c539a12d347dcfed36281bf941c327a6fb309a6a28f3af0a8d804c82302c47f",
+            "actual_sha256": "5c539a12d347dcfed36281bf941c327a6fb309a6a28f3af0a8d804c82302c47f",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0012/config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "663c96b9a3fdd06bcadd5c71d6c1d8a7d6b42b11bda2e85316e3987d4f0c3594",
+            "actual_sha256": "663c96b9a3fdd06bcadd5c71d6c1d8a7d6b42b11bda2e85316e3987d4f0c3594",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0012/evidence_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "4b38b1ae38bbbc75831238afbfb5ca4aa9b6e01b80a28eab66460eedd15a3fe4",
+            "actual_sha256": "4b38b1ae38bbbc75831238afbfb5ca4aa9b6e01b80a28eab66460eedd15a3fe4",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/revalidation_index.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "2aa57cad62c895279e194173b6af4ace9616cc83a8cbfe3c474823682a7126b0",
+            "actual_sha256": "2aa57cad62c895279e194173b6af4ace9616cc83a8cbfe3c474823682a7126b0",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/revalidation_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "98274fddad3eecb891e37ff1457c6c240941ad5911303242732861c81b881f98",
+            "actual_sha256": "98274fddad3eecb891e37ff1457c6c240941ad5911303242732861c81b881f98",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0001/result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "a09ec8549ef521e3f72e04cea4f9a385ba045b518ae815008ce28c2ed806b342",
+            "actual_sha256": "a09ec8549ef521e3f72e04cea4f9a385ba045b518ae815008ce28c2ed806b342",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0001/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "531a4e1481d4454017c52f915fcc24fffd0267dfa267e70636696b8755eaa751",
+            "actual_sha256": "531a4e1481d4454017c52f915fcc24fffd0267dfa267e70636696b8755eaa751",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0001/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "63e0c0b3288a8f8f8fffb2c4b1d9b19c4bcd47b6aad32786cc15bbf77787d911",
+            "actual_sha256": "63e0c0b3288a8f8f8fffb2c4b1d9b19c4bcd47b6aad32786cc15bbf77787d911",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0001/config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "da9269c2cae033d725223f81bb5e129dfcd38c856abebc265c0fc825ac2d801f",
+            "actual_sha256": "da9269c2cae033d725223f81bb5e129dfcd38c856abebc265c0fc825ac2d801f",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/third_review/02_project_evidence_inventory.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "e326344a974bfd705011cbe9dbdcbb58eabb3bc7725b51ef85628c6855efafda",
+            "actual_sha256": "e326344a974bfd705011cbe9dbdcbb58eabb3bc7725b51ef85628c6855efafda",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/third_review/01_environment_versions.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "c187bdbebfc152f51355c76e393e9db2fc7d57ffae9350a501bd65084eb05ce0",
+            "actual_sha256": "c187bdbebfc152f51355c76e393e9db2fc7d57ffae9350a501bd65084eb05ce0",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0005/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "actual_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0005/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe",
+            "actual_sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0005/result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9cb74dc08d6387923c2adffba11757cbc8f31d939deae39744e7fdecb2ec53e7",
+            "actual_sha256": "9cb74dc08d6387923c2adffba11757cbc8f31d939deae39744e7fdecb2ec53e7",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0005/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "bf4bd4927127bb445d04d5807a70558bc16b08a9e2a79ffb685e44f294777ab4",
+            "actual_sha256": "bf4bd4927127bb445d04d5807a70558bc16b08a9e2a79ffb685e44f294777ab4",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0005/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "fe73a854e68bba1722ab3cc013af04fc766025650742c1a4916754adbc905fe9",
+            "actual_sha256": "fe73a854e68bba1722ab3cc013af04fc766025650742c1a4916754adbc905fe9",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0005/config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "0ea9d583e481ad9a2322ff152fcb97b88947d3db81eb8f07bfc3cd69c8cfe55c",
+            "actual_sha256": "0ea9d583e481ad9a2322ff152fcb97b88947d3db81eb8f07bfc3cd69c8cfe55c",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/DEMO-HYBRID-20261106-120026/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "actual_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/DEMO-HYBRID-20261106-120026/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe",
+            "actual_sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/DEMO-HYBRID-20261106-120026/result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "6d39db4ecbc4f57759bf9196e2c3936158d32c38d8941de249f0f281a9e775dc",
+            "actual_sha256": "6d39db4ecbc4f57759bf9196e2c3936158d32c38d8941de249f0f281a9e775dc",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/DEMO-HYBRID-20261106-120026/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0",
+            "actual_sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/DEMO-HYBRID-20261106-120026/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "af3d60011a17ffea77970087a04545b0316f1ba53f85add7331790d15afb5ef9",
+            "actual_sha256": "af3d60011a17ffea77970087a04545b0316f1ba53f85add7331790d15afb5ef9",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/DEMO-HYBRID-20261106-120026/config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "b50e02712b12b432151f286180a592bf04cca67be163ba2879c8710bcc05ac77",
+            "actual_sha256": "b50e02712b12b432151f286180a592bf04cca67be163ba2879c8710bcc05ac77",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0010/orchestration_manifest.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "f6de5cafa72133d2d92f4b7ed726c94c18e0b32e3f58c9fdf40f9e30e5a9e5d3",
+            "actual_sha256": "f6de5cafa72133d2d92f4b7ed726c94c18e0b32e3f58c9fdf40f9e30e5a9e5d3",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0010/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "actual_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0010/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585",
+            "actual_sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0010/result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "8fbb9c423491811fc4f1477bc6f7c150bcb0922c126363a3f3f631e4120af5ec",
+            "actual_sha256": "8fbb9c423491811fc4f1477bc6f7c150bcb0922c126363a3f3f631e4120af5ec",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0010/normalized_evidence.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "daabf7798aae145bbe301b259afa2fc5a492ab336d9dc9aaf8b111a3d8b1bfd5",
+            "actual_sha256": "daabf7798aae145bbe301b259afa2fc5a492ab336d9dc9aaf8b111a3d8b1bfd5",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0010/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7",
+            "actual_sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0010/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "7908df7775ad56af247bcaadd39999f9805bb43bb94d2c7720b4e28231770d9a",
+            "actual_sha256": "7908df7775ad56af247bcaadd39999f9805bb43bb94d2c7720b4e28231770d9a",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0010/config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "8c1beceb03bc4d87c653ba25b5badbae62229ab2de37df1868aabb9737b31681",
+            "actual_sha256": "8c1beceb03bc4d87c653ba25b5badbae62229ab2de37df1868aabb9737b31681",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0010/evidence_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "5d23a3b63e1da587daf3ef9b7c9d6cc444792bea39ef1b4c85de5bcbffd9934c",
+            "actual_sha256": "5d23a3b63e1da587daf3ef9b7c9d6cc444792bea39ef1b4c85de5bcbffd9934c",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0015/validation_result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "41477340d2698ea27e830e956b1feafa2e5dfad0b60feca2d97daef5859f584b",
+            "actual_sha256": "41477340d2698ea27e830e956b1feafa2e5dfad0b60feca2d97daef5859f584b",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0015/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "actual_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0015/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe",
+            "actual_sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0015/attack_config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "0960362e1a87a18999db9a423f99dbcf1f2796b188bf7a6ba4b4b61119c3d99e",
+            "actual_sha256": "0960362e1a87a18999db9a423f99dbcf1f2796b188bf7a6ba4b4b61119c3d99e",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0015/validation_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "c86c4294084f40f9469f92e68a7c9ab0302db2006734a42806fd8c7ac1e4d718",
+            "actual_sha256": "c86c4294084f40f9469f92e68a7c9ab0302db2006734a42806fd8c7ac1e4d718",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0015/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7",
+            "actual_sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0015/attack_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "946300522b46d40fe6369201196997acf94d37d49df07a3d229d028b7910ea5d",
+            "actual_sha256": "946300522b46d40fe6369201196997acf94d37d49df07a3d229d028b7910ea5d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0015/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "77a6e845285a89019b7d93faeef236414bd2224b9649b7bdfffa818a18dcacc2",
+            "actual_sha256": "77a6e845285a89019b7d93faeef236414bd2224b9649b7bdfffa818a18dcacc2",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0015/attack_result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "894d73e96d907343e03260caebb40dbd8cf2c02792e59d9ab5dbcce447462578",
+            "actual_sha256": "894d73e96d907343e03260caebb40dbd8cf2c02792e59d9ab5dbcce447462578",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0004/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "actual_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0004/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585",
+            "actual_sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0004/result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "5725706265dc059cec7b597bf6f2bdda5333e46c9f53f43212c59235316546e1",
+            "actual_sha256": "5725706265dc059cec7b597bf6f2bdda5333e46c9f53f43212c59235316546e1",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0004/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7",
+            "actual_sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0004/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "1e13c0b8cd2c65eedd3715b42419cc1d86ec03134f40b2608d6ebb61e0e57968",
+            "actual_sha256": "1e13c0b8cd2c65eedd3715b42419cc1d86ec03134f40b2608d6ebb61e0e57968",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0004/config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "7f4d8508bc8c6fd6adf50f3eb26345f8891dca2eeff3cf68b7f0edf1732d5fba",
+            "actual_sha256": "7f4d8508bc8c6fd6adf50f3eb26345f8891dca2eeff3cf68b7f0edf1732d5fba",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0007/validation_result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "de3b02120053897eedffbfe07ec14faef84a8323e412e07ed8e6463fe8357411",
+            "actual_sha256": "de3b02120053897eedffbfe07ec14faef84a8323e412e07ed8e6463fe8357411",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0007/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "actual_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0007/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585",
+            "actual_sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0007/result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "3b683b6a4ebff7989fc954ef2feb90b0a69c1056369c0fa378392f739063a16c",
+            "actual_sha256": "3b683b6a4ebff7989fc954ef2feb90b0a69c1056369c0fa378392f739063a16c",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0007/validation_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "b774a6e8020935267ebc15a59bf0fa2884382737b71207520cca4f6249f1e8a3",
+            "actual_sha256": "b774a6e8020935267ebc15a59bf0fa2884382737b71207520cca4f6249f1e8a3",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0007/normalized_evidence.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "5857a90fd034804c5d0852a6f35e250cd838c053037d0405eef0a4ed51bb3dff",
+            "actual_sha256": "5857a90fd034804c5d0852a6f35e250cd838c053037d0405eef0a4ed51bb3dff",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0007/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7",
+            "actual_sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0007/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "5acf297e8ad01ffa31095b6d7c774af98c9beedac28f569f138f9a3d4abf6796",
+            "actual_sha256": "5acf297e8ad01ffa31095b6d7c774af98c9beedac28f569f138f9a3d4abf6796",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0007/config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "61845b5d60763804bd1fb549c5c656f0a1130088058e6d6dc3fbdfa7ea4a3346",
+            "actual_sha256": "61845b5d60763804bd1fb549c5c656f0a1130088058e6d6dc3fbdfa7ea4a3346",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0007/evidence_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "7416f53ad19bc55d79e229cb674a9d45e412ed4aeab7e16410c0820a2a3e1389",
+            "actual_sha256": "7416f53ad19bc55d79e229cb674a9d45e412ed4aeab7e16410c0820a2a3e1389",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0011/orchestration_manifest.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "97ede8d62eebb8f5130b5e25b36478e466a6d278bce66d1f44ce5265d3e22d03",
+            "actual_sha256": "97ede8d62eebb8f5130b5e25b36478e466a6d278bce66d1f44ce5265d3e22d03",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0011/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "actual_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0011/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585",
+            "actual_sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0011/result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "4843e587c65a91a71d983a42f83dfbba3e4cfd369241a48ba6bbde26d0aa4485",
+            "actual_sha256": "4843e587c65a91a71d983a42f83dfbba3e4cfd369241a48ba6bbde26d0aa4485",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0011/normalized_evidence.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "5d621729e72bbe4902ac64f0df3dc1d73cb97c10308565cea06e3461838ace68",
+            "actual_sha256": "5d621729e72bbe4902ac64f0df3dc1d73cb97c10308565cea06e3461838ace68",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0011/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e",
+            "actual_sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0011/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "cc0e9e73532501fa67009f5bd6bd102afa6e574c5395a9f61ca9bf390ac7a8cb",
+            "actual_sha256": "cc0e9e73532501fa67009f5bd6bd102afa6e574c5395a9f61ca9bf390ac7a8cb",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0011/config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9bacc7c8c1724c9c7756034bfd9bc9ef7bdf72b780501450379fd16a3bb64ac6",
+            "actual_sha256": "9bacc7c8c1724c9c7756034bfd9bc9ef7bdf72b780501450379fd16a3bb64ac6",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0011/evidence_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "3382b11530cde114301d256306288c9a04c34876cac2e0817d4fcc6bc12358a9",
+            "actual_sha256": "3382b11530cde114301d256306288c9a04c34876cac2e0817d4fcc6bc12358a9",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0014/validation_result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "3d06dbda217a719a2b59476fbd40f3cc810a72217064ff70721bdbaf0da5633e",
+            "actual_sha256": "3d06dbda217a719a2b59476fbd40f3cc810a72217064ff70721bdbaf0da5633e",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0014/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "actual_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0014/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585",
+            "actual_sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0014/attack_config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "a378ed03ff85a62ab1700cb6470d55972ecb548682fdfaf294bdabab83817625",
+            "actual_sha256": "a378ed03ff85a62ab1700cb6470d55972ecb548682fdfaf294bdabab83817625",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0014/validation_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "8eb6c3095e5f6a5b42c837204471184229e6b05f1be65098802a8bf4f45a40e0",
+            "actual_sha256": "8eb6c3095e5f6a5b42c837204471184229e6b05f1be65098802a8bf4f45a40e0",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0014/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7",
+            "actual_sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0014/attack_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "b07dd945c9a62e5bdcab87f879863cbda77b49cb2645c830d262bd472137072e",
+            "actual_sha256": "b07dd945c9a62e5bdcab87f879863cbda77b49cb2645c830d262bd472137072e",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0014/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "3a39e46ff6ff6f4520ec49d34e092f941188f8359980a125d6e321f31470439b",
+            "actual_sha256": "3a39e46ff6ff6f4520ec49d34e092f941188f8359980a125d6e321f31470439b",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0014/attack_result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "f62f2a7908eb04f762f89d3e431a35f83d6d017b4a8a6b08aa47adf250b7ce34",
+            "actual_sha256": "f62f2a7908eb04f762f89d3e431a35f83d6d017b4a8a6b08aa47adf250b7ce34",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0002/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "d66d59375464177d2428d0f5994d294eda29750cb7d28791469b63f38d0a96e3",
+            "actual_sha256": "d66d59375464177d2428d0f5994d294eda29750cb7d28791469b63f38d0a96e3",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0006/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "actual_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0006/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe",
+            "actual_sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0006/result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "bd53283713e2b28063108789f22b5a647a1b8bc3acf9db15cb1487cb9eb35072",
+            "actual_sha256": "bd53283713e2b28063108789f22b5a647a1b8bc3acf9db15cb1487cb9eb35072",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0006/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "461ffebd5bd5d183c58ac5e8cbe8ed5d85577c1a1a94e55c652316c61a60f63c",
+            "actual_sha256": "461ffebd5bd5d183c58ac5e8cbe8ed5d85577c1a1a94e55c652316c61a60f63c",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0006/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "326225271e68c814499747b528ea2a6d76c6384e5d9b586d880170192bd52220",
+            "actual_sha256": "326225271e68c814499747b528ea2a6d76c6384e5d9b586d880170192bd52220",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0006/config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "e1b22821ac438874c1cb6b5afa1870099bbeb9f6b6cd1dfe7f21fc59e38c8a1f",
+            "actual_sha256": "e1b22821ac438874c1cb6b5afa1870099bbeb9f6b6cd1dfe7f21fc59e38c8a1f",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0008/validation_result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "608361098880721c6ec7ad327ae2238344f016c59a72be5d6d9c88ec2478e61d",
+            "actual_sha256": "608361098880721c6ec7ad327ae2238344f016c59a72be5d6d9c88ec2478e61d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0008/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "actual_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0008/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585",
+            "actual_sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0008/result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "838eda82cfa6cedef78d35d500f0712a450a5e21898697d4b85dbe212aeecb24",
+            "actual_sha256": "838eda82cfa6cedef78d35d500f0712a450a5e21898697d4b85dbe212aeecb24",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0008/validation_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "3cbf8c8ce125981a44f1318d19d6cf1b452891a0d88786042c8b167204f05309",
+            "actual_sha256": "3cbf8c8ce125981a44f1318d19d6cf1b452891a0d88786042c8b167204f05309",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0008/normalized_evidence.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "f20e87174ab165b84cf017c506bba2675779b62aea19f768e46aca0998b8b4af",
+            "actual_sha256": "f20e87174ab165b84cf017c506bba2675779b62aea19f768e46aca0998b8b4af",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0008/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e",
+            "actual_sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0008/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "3ab36c1ac71821ef55dcb22bb4b74d5490ac3e8c47e03de9eb558a025aded857",
+            "actual_sha256": "3ab36c1ac71821ef55dcb22bb4b74d5490ac3e8c47e03de9eb558a025aded857",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0008/config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "0e9f974c477f977c45dc05f23eedae0c3cf59e624e30f8aeb24d88d5b26c7c2d",
+            "actual_sha256": "0e9f974c477f977c45dc05f23eedae0c3cf59e624e30f8aeb24d88d5b26c7c2d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0008/evidence_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "2d7ad4ad0cf9cbba477cccb1db75331bb17a9975e88565cf5594cda79b8d09fa",
+            "actual_sha256": "2d7ad4ad0cf9cbba477cccb1db75331bb17a9975e88565cf5594cda79b8d09fa",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0009/validation_result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "a5eb4d7b2a0a18e275d079a4c6e13556a211d9ff9cfd66725ce1f62e35bdd274",
+            "actual_sha256": "a5eb4d7b2a0a18e275d079a4c6e13556a211d9ff9cfd66725ce1f62e35bdd274",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0009/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "actual_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0009/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe",
+            "actual_sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0009/result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "d5bfedffe404c26ac10f812061603b4fbcd02f214288aa4e744a74f8e8f5c44b",
+            "actual_sha256": "d5bfedffe404c26ac10f812061603b4fbcd02f214288aa4e744a74f8e8f5c44b",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0009/validation_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "4fd9e59d12d26052c78911d6f7610d7461f9678ec5a6d4a6806c7cc8f084fc20",
+            "actual_sha256": "4fd9e59d12d26052c78911d6f7610d7461f9678ec5a6d4a6806c7cc8f084fc20",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0009/normalized_evidence.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "62a078109fbb483a830070f1ef82e26894d0dd4a41a7ec0e8dbf278c6c4f5202",
+            "actual_sha256": "62a078109fbb483a830070f1ef82e26894d0dd4a41a7ec0e8dbf278c6c4f5202",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0009/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0",
+            "actual_sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0009/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "686b6ecc045410fa1fc788898d06e3bc064c402a8a7ac29effcfaf26a056b063",
+            "actual_sha256": "686b6ecc045410fa1fc788898d06e3bc064c402a8a7ac29effcfaf26a056b063",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0009/config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "e1815a30feec5a0a903673bc19612b7c3e5cc9b10e1386bfcd053c8eeb17db51",
+            "actual_sha256": "e1815a30feec5a0a903673bc19612b7c3e5cc9b10e1386bfcd053c8eeb17db51",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0009/evidence_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "553c56fea3bebf27ce16abd6ffe263fe937c06242b857fb64aa435ed35ccd030",
+            "actual_sha256": "553c56fea3bebf27ce16abd6ffe263fe937c06242b857fb64aa435ed35ccd030",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/mitigation/RUN-0014_mitigation.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "e7e1ab55d7881f30674db9746a71bd4206f42df8512b9d6a05add94f1f4a04a3",
+            "actual_sha256": "e7e1ab55d7881f30674db9746a71bd4206f42df8512b9d6a05add94f1f4a04a3",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/mitigation/mitigation_index.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "b07abeaeca876d8138a30b2d78509ef896841b6da450fc4b8be3c4fbae9a2bb3",
+            "actual_sha256": "b07abeaeca876d8138a30b2d78509ef896841b6da450fc4b8be3c4fbae9a2bb3",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/mitigation/hybrid_only_enforcement_profile.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "2621a527552b6e5be9741b33ab6f19dec5d309a5218029d052106bffbf8d1135",
+            "actual_sha256": "2621a527552b6e5be9741b33ab6f19dec5d309a5218029d052106bffbf8d1135",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/mitigation/RUN-0015_mitigation.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "0cfbe38b7f114099b543a80a53caf646c60e644e8933b297b4a32212460fbb4d",
+            "actual_sha256": "0cfbe38b7f114099b543a80a53caf646c60e644e8933b297b4a32212460fbb4d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/mitigation/RUN-0013_mitigation.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "6b46715d12b208d0b2a7ffa1abc74ba7bb32b0e143626d17e70d13a7e065ef88",
+            "actual_sha256": "6b46715d12b208d0b2a7ffa1abc74ba7bb32b0e143626d17e70d13a7e065ef88",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/mitigation/mitigation_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "76c293ad0ffb1636273846d4d0296b1f29ead26aedc406bfd9045bfb880aaa6e",
+            "actual_sha256": "76c293ad0ffb1636273846d4d0296b1f29ead26aedc406bfd9045bfb880aaa6e",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0013/validation_result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "623250227026ad3b247b68116bed9be1bcbb3e9b5a8393f421e84719c48c8373",
+            "actual_sha256": "623250227026ad3b247b68116bed9be1bcbb3e9b5a8393f421e84719c48c8373",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0013/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "actual_sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0013/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585",
+            "actual_sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0013/attack_config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "7b558b13470f19c90f33f480712ca70f970b10d0a56cee2d1337eaa5112a87fb",
+            "actual_sha256": "7b558b13470f19c90f33f480712ca70f970b10d0a56cee2d1337eaa5112a87fb",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0013/validation_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "04d846e7b22ed48b7120887cbbf6b0d805176afc2b16a1b72382185c3712262a",
+            "actual_sha256": "04d846e7b22ed48b7120887cbbf6b0d805176afc2b16a1b72382185c3712262a",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0013/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7",
+            "actual_sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0013/attack_summary.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "8ea690cde8f1b2259f4c0501c2ef6f412b5d7ee32859ffcd0faa94971be19957",
+            "actual_sha256": "8ea690cde8f1b2259f4c0501c2ef6f412b5d7ee32859ffcd0faa94971be19957",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0013/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "df0301eb73f0f7e73735d2428bf6b8b395c7c6727c43a73a333fdf1df6c4cba8",
+            "actual_sha256": "df0301eb73f0f7e73735d2428bf6b8b395c7c6727c43a73a333fdf1df6c4cba8",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0013/attack_result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "bbcb0356cc3235f439b44a3dbb00c6b9b719459351dc4f4a4046abd77a9e7d6d",
+            "actual_sha256": "bbcb0356cc3235f439b44a3dbb00c6b9b719459351dc4f4a4046abd77a9e7d6d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/RUN-0003/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "ae8aba45ee9dc5ed1034734a40788fc617e95dac81473daea3ec18158c63ce6b",
+            "actual_sha256": "ae8aba45ee9dc5ed1034734a40788fc617e95dac81473daea3ec18158c63ce6b",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0001/revalidation_config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "90435b1e94e284515c364ece583cd06d723517045ef2b2a909a8441fdbbdf1a5",
+            "actual_sha256": "90435b1e94e284515c364ece583cd06d723517045ef2b2a909a8441fdbbdf1a5",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0001/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "c047094a07de73b82b91e8e560e596d68258baae4b0e0118a8d4df2ef2b53308",
+            "actual_sha256": "c047094a07de73b82b91e8e560e596d68258baae4b0e0118a8d4df2ef2b53308",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0001/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "685d67292db00874288e92917f8213ddf21bb3f9bea64db49b15a936f4ee632d",
+            "actual_sha256": "685d67292db00874288e92917f8213ddf21bb3f9bea64db49b15a936f4ee632d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0001/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "dbaacc14085bfb9c7328949b9b883299ddd95d153bf04dccd3455f3d602760b6",
+            "actual_sha256": "dbaacc14085bfb9c7328949b9b883299ddd95d153bf04dccd3455f3d602760b6",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0001/revalidation_result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "3aa23b38c154282d91bb958befba74e55baa3f24d8a8383201df3d3f67892cf8",
+            "actual_sha256": "3aa23b38c154282d91bb958befba74e55baa3f24d8a8383201df3d3f67892cf8",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0001/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "9db505e55c6feee61623d0443ebbaa33a02ddf30d895c340d879bed80acd7800",
+            "actual_sha256": "9db505e55c6feee61623d0443ebbaa33a02ddf30d895c340d879bed80acd7800",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0003/revalidation_config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "a90e2dafaffddbc1b75f83338dee94d55bfe32e9bc6c74eedbc9e9888464c348",
+            "actual_sha256": "a90e2dafaffddbc1b75f83338dee94d55bfe32e9bc6c74eedbc9e9888464c348",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0003/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "a58fe1a36a29d605ec27526af0c35aba75ae89c30416ad055a3800c3354d1777",
+            "actual_sha256": "a58fe1a36a29d605ec27526af0c35aba75ae89c30416ad055a3800c3354d1777",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0003/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "685d67292db00874288e92917f8213ddf21bb3f9bea64db49b15a936f4ee632d",
+            "actual_sha256": "685d67292db00874288e92917f8213ddf21bb3f9bea64db49b15a936f4ee632d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0003/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "ccc7dbda36afa5bfe33eb5dc01d6bfd90745391542ddd283a2f632902fa3b3b9",
+            "actual_sha256": "ccc7dbda36afa5bfe33eb5dc01d6bfd90745391542ddd283a2f632902fa3b3b9",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0003/revalidation_result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "f8f0c819591538a41191ced75ed7b531460de9b0f87171fd5797405360d0d51e",
+            "actual_sha256": "f8f0c819591538a41191ced75ed7b531460de9b0f87171fd5797405360d0d51e",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0003/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "5d4bf2da56fd72908df73e07fe7ab6408d72b0b6a6acb440d1d44d85579a3091",
+            "actual_sha256": "5d4bf2da56fd72908df73e07fe7ab6408d72b0b6a6acb440d1d44d85579a3091",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0002/revalidation_config.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "6b5b346684080c59f5789b2b8704dd95fab8c0fef83b18408e437da7edcaedfe",
+            "actual_sha256": "6b5b346684080c59f5789b2b8704dd95fab8c0fef83b18408e437da7edcaedfe",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0002/server.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "2702be8d26ed383991e1429dde4afff13fc55957a36e437ec0f63c81245dea84",
+            "actual_sha256": "2702be8d26ed383991e1429dde4afff13fc55957a36e437ec0f63c81245dea84",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0002/tcpdump.log",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "685d67292db00874288e92917f8213ddf21bb3f9bea64db49b15a936f4ee632d",
+            "actual_sha256": "685d67292db00874288e92917f8213ddf21bb3f9bea64db49b15a936f4ee632d",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0002/handshake.txt",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "c8341b1467cf0c55b351536f78af01e26c552222ec611471a933234897a1dbb4",
+            "actual_sha256": "c8341b1467cf0c55b351536f78af01e26c552222ec611471a933234897a1dbb4",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0002/revalidation_result.json",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "7a9f11ab6b1a09ff777cac844dd49688b675da480200de500218febfc8cb43bf",
+            "actual_sha256": "7a9f11ab6b1a09ff777cac844dd49688b675da480200de500218febfc8cb43bf",
+            "status": "PASS"
+          },
+          {
+            "path": "evidence/revalidation/REVAL-0002/traffic.pcap",
+            "exists": true,
+            "hash_match": true,
+            "expected_sha256": "79f512b7d3837d03408aaefdcac84c5328243ed22952429586722d8dd8ba295d",
+            "actual_sha256": "79f512b7d3837d03408aaefdcac84c5328243ed22952429586722d8dd8ba295d",
+            "status": "PASS"
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": {
+    "baseline_success_rate_percent": 100.0,
+    "attack_detection_rate_percent": 100.0,
+    "mitigation_application_rate_percent": 100.0,
+    "revalidation_effectiveness_rate_percent": 100.0,
+    "evidence_completeness_percent": 100.0
+  },
+  "selected_scenarios": {
+    "baseline": [
+      "RUN-0007",
+      "RUN-0008",
+      "RUN-0009"
+    ],
+    "orchestrated_baseline": [
+      "RUN-0010",
+      "RUN-0011",
+      "RUN-0012"
+    ],
+    "attacks": [
+      "RUN-0013",
+      "RUN-0014",
+      "RUN-0015"
+    ],
+    "revalidation": [
+      "REVAL-0001",
+      "REVAL-0002",
+      "REVAL-0003"
+    ]
+  },
+  "traceability": [
+    {
+      "attack_run": "RUN-0013",
+      "scenario": "downgrade",
+      "validation_artifact": "evidence/RUN-0013/validation_result.json",
+      "mitigation_artifact": "evidence/mitigation/RUN-0013_mitigation.json",
+      "revalidation_run": "REVAL-0001",
+      "revalidation_artifact": "evidence/revalidation/REVAL-0001/revalidation_result.json",
+      "final_security_state": "NON-HYBRID REJECTED"
+    },
+    {
+      "attack_run": "RUN-0014",
+      "scenario": "fallback",
+      "validation_artifact": "evidence/RUN-0014/validation_result.json",
+      "mitigation_artifact": "evidence/mitigation/RUN-0014_mitigation.json",
+      "revalidation_run": "REVAL-0002",
+      "revalidation_artifact": "evidence/revalidation/REVAL-0002/revalidation_result.json",
+      "final_security_state": "NON-HYBRID REJECTED"
+    },
+    {
+      "attack_run": "RUN-0015",
+      "scenario": "negotiation",
+      "validation_artifact": "evidence/RUN-0015/validation_result.json",
+      "mitigation_artifact": "evidence/mitigation/RUN-0015_mitigation.json",
+      "revalidation_run": "REVAL-0003",
+      "revalidation_artifact": "evidence/revalidation/REVAL-0003/revalidation_result.json",
+      "final_security_state": "NON-HYBRID REJECTED"
+    }
+  ],
+  "research_boundary": "Selected controlled TLS 1.3 hybrid-PQC transition scenarios only."
+}

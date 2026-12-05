@@ -1,0 +1,128 @@
+{
+    "experiment": "Hybrid PQC TLS anomaly detection",
+    "model_selection_metric": "Validation PR-AUC",
+    "test_threshold": 0.5,
+    "feature_sets": [
+        "A",
+        "B",
+        "C"
+    ],
+    "models": [
+        "Logistic_Regression",
+        "Random_Forest",
+        "Gradient_Boosting"
+    ],
+    "validation_comparisons": [
+        {
+            "Feature_Set": "A",
+            "Model": "Logistic_Regression",
+            "Validation_PR_AUC": 0.5878079824878946,
+            "Validation_ROC_AUC": 0.75,
+            "Validation_F1": 0.2
+        },
+        {
+            "Feature_Set": "A",
+            "Model": "Random_Forest",
+            "Validation_PR_AUC": 0.5897547180225859,
+            "Validation_ROC_AUC": 0.7044222142857143,
+            "Validation_F1": 0.2
+        },
+        {
+            "Feature_Set": "A",
+            "Model": "Gradient_Boosting",
+            "Validation_PR_AUC": 0.6137154609507148,
+            "Validation_ROC_AUC": 0.7366574285714286,
+            "Validation_F1": 0.6648936170212766
+        },
+        {
+            "Feature_Set": "B",
+            "Model": "Logistic_Regression",
+            "Validation_PR_AUC": 0.5878079824878946,
+            "Validation_ROC_AUC": 0.75,
+            "Validation_F1": 0.2
+        },
+        {
+            "Feature_Set": "B",
+            "Model": "Random_Forest",
+            "Validation_PR_AUC": 0.5660900254358926,
+            "Validation_ROC_AUC": 0.5882434285714286,
+            "Validation_F1": 0.2
+        },
+        {
+            "Feature_Set": "B",
+            "Model": "Gradient_Boosting",
+            "Validation_PR_AUC": 0.6137154609507148,
+            "Validation_ROC_AUC": 0.7366574285714286,
+            "Validation_F1": 0.6648936170212766
+        },
+        {
+            "Feature_Set": "C",
+            "Model": "Logistic_Regression",
+            "Validation_PR_AUC": 0.5878081972996961,
+            "Validation_ROC_AUC": 0.75,
+            "Validation_F1": 0.2
+        },
+        {
+            "Feature_Set": "C",
+            "Model": "Random_Forest",
+            "Validation_PR_AUC": 0.5965130600833538,
+            "Validation_ROC_AUC": 0.7493973571428572,
+            "Validation_F1": 0.2
+        },
+        {
+            "Feature_Set": "C",
+            "Model": "Gradient_Boosting",
+            "Validation_PR_AUC": 0.6069512260240683,
+            "Validation_ROC_AUC": 0.7337857142857143,
+            "Validation_F1": 0.3492296404988995
+        }
+    ],
+    "selected_model_test_results": [
+        {
+            "Feature_Set": "A",
+            "Selected_Model": "Gradient_Boosting",
+            "Test_Precision": 1.0,
+            "Test_Recall": 0.501,
+            "Test_F1": 0.6675549633577615,
+            "Test_ROC_AUC": 1.0,
+            "Test_PR_AUC": 1.0,
+            "False_Positive_Rate": 0.0,
+            "Inference_Time_Seconds": 0.010199474003456999,
+            "TN": 7000,
+            "FP": 0,
+            "FN": 499,
+            "TP": 501
+        },
+        {
+            "Feature_Set": "B",
+            "Selected_Model": "Gradient_Boosting",
+            "Test_Precision": 1.0,
+            "Test_Recall": 0.501,
+            "Test_F1": 0.6675549633577615,
+            "Test_ROC_AUC": 1.0,
+            "Test_PR_AUC": 1.0,
+            "False_Positive_Rate": 0.0,
+            "Inference_Time_Seconds": 0.009838893995038234,
+            "TN": 7000,
+            "FP": 0,
+            "FN": 499,
+            "TP": 501
+        },
+        {
+            "Feature_Set": "C",
+            "Selected_Model": "Gradient_Boosting",
+            "Test_Precision": 1.0,
+            "Test_Recall": 1.0,
+            "Test_F1": 1.0,
+            "Test_ROC_AUC": 1.0,
+            "Test_PR_AUC": 1.0,
+            "False_Positive_Rate": 0.0,
+            "Inference_Time_Seconds": 0.007040659002086613,
+            "TN": 7000,
+            "FP": 0,
+            "FN": 0,
+            "TP": 1000
+        }
+    ],
+    "warning": "A and B contain anomaly-associated missingness. Their results are exploratory and may be affected by missingness leakage. C is the primary conservative feature-set evaluation."
+}

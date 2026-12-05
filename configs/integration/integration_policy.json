@@ -1,0 +1,48 @@
+{
+  "policy_version": "1.0",
+  "name": "Hybrid PQC Final Integration Policy",
+  "mode": "NON_DESTRUCTIVE_REGRESSION",
+
+  "required_phases": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+
+  "baseline_runs": [
+    "RUN-0007",
+    "RUN-0008",
+    "RUN-0009"
+  ],
+
+  "orchestrated_baseline_runs": [
+    "RUN-0010",
+    "RUN-0011",
+    "RUN-0012"
+  ],
+
+  "attack_runs": [
+    "RUN-0013",
+    "RUN-0014",
+    "RUN-0015"
+  ],
+
+  "revalidation_runs": [
+    "REVAL-0001",
+    "REVAL-0002",
+    "REVAL-0003"
+  ],
+
+  "required_metrics": {
+    "baseline_success_rate_percent": 100.0,
+    "attack_detection_rate_percent": 100.0,
+    "mitigation_application_rate_percent": 100.0,
+    "revalidation_effectiveness_rate_percent": 100.0,
+    "evidence_completeness_percent": 100.0
+  }
+}

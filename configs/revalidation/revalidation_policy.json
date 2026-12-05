@@ -1,0 +1,36 @@
+{
+  "policy_version": "1.0",
+
+  "name": "Hybrid PQC Transition Revalidation Policy",
+
+  "required_protocol": "TLSv1.3",
+
+  "required_key_exchange": "X25519MLKEM768",
+
+  "mitigation": {
+    "strategy": "REJECT_NON_HYBRID",
+    "allow_classical_fallback": false,
+    "allow_pqc_only": false,
+    "expected_non_hybrid_result": "HANDSHAKE_REJECTED"
+  },
+
+  "scenarios": {
+    "downgrade": {
+      "id": "REVAL-DOWNGRADE-001",
+      "attack_group": "X25519",
+      "expected_result": "HANDSHAKE_REJECTED"
+    },
+
+    "fallback": {
+      "id": "REVAL-FALLBACK-001",
+      "attack_group": "X25519",
+      "expected_result": "HANDSHAKE_REJECTED"
+    },
+
+    "negotiation": {
+      "id": "REVAL-NEGOTIATION-001",
+      "attack_group": "X25519",
+      "expected_result": "HANDSHAKE_REJECTED"
+    }
+  }
+}

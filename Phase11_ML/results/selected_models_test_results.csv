@@ -1,0 +1,4 @@
+Feature_Set,Selected_Model,Test_Precision,Test_Recall,Test_F1,Test_ROC_AUC,Test_PR_AUC,False_Positive_Rate,Inference_Time_Seconds,TN,FP,FN,TP
+A,Gradient_Boosting,1.0,0.501,0.6675549633577615,1.0,1.0,0.0,0.010199474003456999,7000,0,499,501
+B,Gradient_Boosting,1.0,0.501,0.6675549633577615,1.0,1.0,0.0,0.009838893995038234,7000,0,499,501
+C,Gradient_Boosting,1.0,1.0,1.0,1.0,1.0,0.0,0.007040659002086613,7000,0,0,1000

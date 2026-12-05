@@ -1,0 +1,12 @@
+{
+  "phase": 12,
+  "required_protocol": "TLSv1.3",
+  "required_key_exchange": "X25519MLKEM768",
+  "required_certificate_validation": "PASS",
+  "ml": {
+    "model_path": "Phase11_ML/models/best_model_feature_set_C.joblib",
+    "threshold": 0.995531,
+    "role": "ADVISORY_ONLY"
+  },
+  "output_directory": "evidence/phase12"
+}

@@ -1,0 +1,13 @@
+{
+  "experiment": {
+    "name": "TLS 1.3 Hybrid Baseline",
+    "mode": "hybrid",
+    "expected": {
+      "protocol": "TLSv1.3",
+      "key_exchange": "X25519MLKEM768",
+      "certificate_validation": "PASS",
+      "handshake": "SUCCESS",
+      "attack": "NONE"
+    }
+  }
+}

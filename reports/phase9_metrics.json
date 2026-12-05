@@ -1,0 +1,1039 @@
+{
+  "phase": 9,
+  "name": "Metrics & Reporting",
+  "generated_at_utc": "2026-11-06T17:02:02.577422+00:00",
+  "policy_version": "1.0",
+  "baseline": {
+    "runs_tested": 3,
+    "runs_passed": 3,
+    "success_rate_percent": 100.0,
+    "results": [
+      {
+        "run_id": "RUN-0007",
+        "category": "baseline",
+        "scenario": "classical",
+        "protocol": "TLSv1.3",
+        "key_exchange": "X25519",
+        "handshake": "SUCCESS",
+        "certificate_validation": "PASS",
+        "pcap_size_bytes": 3982,
+        "pcap_packets": 15,
+        "status": "PASS"
+      },
+      {
+        "run_id": "RUN-0008",
+        "category": "baseline",
+        "scenario": "pqc",
+        "protocol": "TLSv1.3",
+        "key_exchange": "MLKEM768",
+        "handshake": "SUCCESS",
+        "certificate_validation": "PASS",
+        "pcap_size_bytes": 6182,
+        "pcap_packets": 15,
+        "status": "PASS"
+      },
+      {
+        "run_id": "RUN-0009",
+        "category": "baseline",
+        "scenario": "hybrid",
+        "protocol": "TLSv1.3",
+        "key_exchange": "X25519MLKEM768",
+        "handshake": "SUCCESS",
+        "certificate_validation": "PASS",
+        "pcap_size_bytes": 6328,
+        "pcap_packets": 16,
+        "status": "PASS"
+      }
+    ]
+  },
+  "attacks": {
+    "scenarios_tested": 3,
+    "scenarios_detected": 3,
+    "detection_rate_percent": 100.0,
+    "results": [
+      {
+        "run_id": "RUN-0013",
+        "category": "attack",
+        "scenario": "downgrade",
+        "observed_key_exchange": "X25519",
+        "detection": "DETECTED",
+        "finding": "DOWNGRADE_DETECTED",
+        "policy_violation": true,
+        "validation_status": "PASS",
+        "security_decision": "CONTROLLED_VIOLATION_CONFIRMED",
+        "pcap_size_bytes": 3982,
+        "pcap_packets": 15,
+        "status": "DETECTED"
+      },
+      {
+        "run_id": "RUN-0014",
+        "category": "attack",
+        "scenario": "fallback",
+        "observed_key_exchange": "X25519",
+        "detection": "DETECTED",
+        "finding": "FALLBACK_DETECTED",
+        "policy_violation": true,
+        "validation_status": "PASS",
+        "security_decision": "CONTROLLED_VIOLATION_CONFIRMED",
+        "pcap_size_bytes": 3982,
+        "pcap_packets": 15,
+        "status": "DETECTED"
+      },
+      {
+        "run_id": "RUN-0015",
+        "category": "attack",
+        "scenario": "negotiation",
+        "observed_key_exchange": "X25519",
+        "detection": "DETECTED",
+        "finding": "NEGOTIATION_POLICY_VIOLATION",
+        "policy_violation": true,
+        "validation_status": "PASS",
+        "security_decision": "CONTROLLED_VIOLATION_CONFIRMED",
+        "pcap_size_bytes": 4064,
+        "pcap_packets": 16,
+        "status": "DETECTED"
+      }
+    ]
+  },
+  "mitigation": {
+    "scenarios_tested": 3,
+    "scenarios_mitigated": 3,
+    "application_rate_percent": 100.0,
+    "results": [
+      {
+        "run_id": "RUN-0013",
+        "category": "mitigation",
+        "scenario": "downgrade",
+        "action": "REJECT_NON_HYBRID",
+        "connection_behavior": "REJECT_CONNECTION",
+        "required_key_exchange": "X25519MLKEM768",
+        "allow_classical_fallback": false,
+        "allow_pqc_only": false,
+        "status": "APPLIED"
+      },
+      {
+        "run_id": "RUN-0014",
+        "category": "mitigation",
+        "scenario": "fallback",
+        "action": "REJECT_NON_HYBRID",
+        "connection_behavior": "REJECT_CONNECTION",
+        "required_key_exchange": "X25519MLKEM768",
+        "allow_classical_fallback": false,
+        "allow_pqc_only": false,
+        "status": "APPLIED"
+      },
+      {
+        "run_id": "RUN-0015",
+        "category": "mitigation",
+        "scenario": "negotiation",
+        "action": "REJECT_NON_HYBRID",
+        "connection_behavior": "REJECT_CONNECTION",
+        "required_key_exchange": "X25519MLKEM768",
+        "allow_classical_fallback": false,
+        "allow_pqc_only": false,
+        "status": "APPLIED"
+      }
+    ]
+  },
+  "revalidation": {
+    "scenarios_tested": 3,
+    "scenarios_effective": 3,
+    "effectiveness_rate_percent": 100.0,
+    "results": [
+      {
+        "experiment_id": "REVAL-0001",
+        "category": "revalidation",
+        "scenario": "downgrade",
+        "expected_result": "HANDSHAKE_REJECTED",
+        "observed_result": "HANDSHAKE_REJECTED",
+        "handshake": "REJECTED",
+        "rejection_detected": true,
+        "pcap_packets": 10,
+        "mitigation_effective": true,
+        "security_decision": "MITIGATION_EFFECTIVE",
+        "status": "EFFECTIVE"
+      },
+      {
+        "experiment_id": "REVAL-0002",
+        "category": "revalidation",
+        "scenario": "fallback",
+        "expected_result": "HANDSHAKE_REJECTED",
+        "observed_result": "HANDSHAKE_REJECTED",
+        "handshake": "REJECTED",
+        "rejection_detected": true,
+        "pcap_packets": 10,
+        "mitigation_effective": true,
+        "security_decision": "MITIGATION_EFFECTIVE",
+        "status": "EFFECTIVE"
+      },
+      {
+        "experiment_id": "REVAL-0003",
+        "category": "revalidation",
+        "scenario": "negotiation",
+        "expected_result": "HANDSHAKE_REJECTED",
+        "observed_result": "HANDSHAKE_REJECTED",
+        "handshake": "REJECTED",
+        "rejection_detected": true,
+        "pcap_packets": 10,
+        "mitigation_effective": true,
+        "security_decision": "MITIGATION_EFFECTIVE",
+        "status": "EFFECTIVE"
+      }
+    ],
+    "overall_status": "PASS"
+  },
+  "evidence": {
+    "overall_completeness_percent": 100.0,
+    "categories": {
+      "baseline": {
+        "required_artifacts": 6,
+        "present_artifacts": 6,
+        "completeness_percent": 100.0
+      },
+      "attack": {
+        "required_artifacts": 12,
+        "present_artifacts": 12,
+        "completeness_percent": 100.0
+      },
+      "revalidation": {
+        "required_artifacts": 9,
+        "present_artifacts": 9,
+        "completeness_percent": 100.0
+      }
+    }
+  },
+  "transition_matrix": [
+    {
+      "stage": "baseline",
+      "configuration": "classical",
+      "key_exchange": "X25519",
+      "expected_behavior": "Handshake succeeds",
+      "observed_behavior": "Handshake succeeds",
+      "security_result": "PASS"
+    },
+    {
+      "stage": "baseline",
+      "configuration": "pqc",
+      "key_exchange": "MLKEM768",
+      "expected_behavior": "Handshake succeeds",
+      "observed_behavior": "Handshake succeeds",
+      "security_result": "PASS"
+    },
+    {
+      "stage": "baseline",
+      "configuration": "hybrid",
+      "key_exchange": "X25519MLKEM768",
+      "expected_behavior": "Handshake succeeds",
+      "observed_behavior": "Handshake succeeds",
+      "security_result": "PASS"
+    },
+    {
+      "stage": "attack",
+      "configuration": "downgrade",
+      "key_exchange": "X25519",
+      "expected_behavior": "Violation detected",
+      "observed_behavior": "Policy violation detected",
+      "security_result": "CONFIRMED"
+    },
+    {
+      "stage": "attack",
+      "configuration": "fallback",
+      "key_exchange": "X25519",
+      "expected_behavior": "Violation detected",
+      "observed_behavior": "Policy violation detected",
+      "security_result": "CONFIRMED"
+    },
+    {
+      "stage": "attack",
+      "configuration": "negotiation",
+      "key_exchange": "X25519",
+      "expected_behavior": "Violation detected",
+      "observed_behavior": "Policy violation detected",
+      "security_result": "CONFIRMED"
+    },
+    {
+      "stage": "mitigation",
+      "configuration": "downgrade",
+      "key_exchange": "X25519",
+      "expected_behavior": "Non-hybrid rejected",
+      "observed_behavior": "REJECT_NON_HYBRID",
+      "security_result": "APPLIED"
+    },
+    {
+      "stage": "mitigation",
+      "configuration": "fallback",
+      "key_exchange": "X25519",
+      "expected_behavior": "Non-hybrid rejected",
+      "observed_behavior": "REJECT_NON_HYBRID",
+      "security_result": "APPLIED"
+    },
+    {
+      "stage": "mitigation",
+      "configuration": "negotiation",
+      "key_exchange": "X25519",
+      "expected_behavior": "Non-hybrid rejected",
+      "observed_behavior": "REJECT_NON_HYBRID",
+      "security_result": "APPLIED"
+    },
+    {
+      "stage": "revalidation",
+      "configuration": "downgrade",
+      "key_exchange": "X25519",
+      "expected_behavior": "Handshake rejected",
+      "observed_behavior": "Handshake rejected",
+      "security_result": "EFFECTIVE"
+    },
+    {
+      "stage": "revalidation",
+      "configuration": "fallback",
+      "key_exchange": "X25519",
+      "expected_behavior": "Handshake rejected",
+      "observed_behavior": "Handshake rejected",
+      "security_result": "EFFECTIVE"
+    },
+    {
+      "stage": "revalidation",
+      "configuration": "negotiation",
+      "key_exchange": "X25519",
+      "expected_behavior": "Handshake rejected",
+      "observed_behavior": "Handshake rejected",
+      "security_result": "EFFECTIVE"
+    }
+  ],
+  "input_inventory": [
+    {
+      "path": "evidence/validation_index.json",
+      "size_bytes": 1159,
+      "sha256": "7d8fe97fc3314fdb74cd85a0bba9aeeaa66bf488b0455b97bf412220159a9f86"
+    },
+    {
+      "path": "evidence/index.json",
+      "size_bytes": 2700,
+      "sha256": "e958f46681dcb0d4ae9c2b202fdb441f9710f315d42a6132c3e37ffa3b09669c"
+    },
+    {
+      "path": "evidence/orchestration_index.json",
+      "size_bytes": 1044,
+      "sha256": "3963334f3acb21117dbdc148247af6538cb8c6348d1346811eacc2b4214642ac"
+    },
+    {
+      "path": "evidence/RUN-0012/orchestration_manifest.json",
+      "size_bytes": 834,
+      "sha256": "93317966320cde833bc106d6d6ab6047665033bbd0c5a8a1e739871ca787d405"
+    },
+    {
+      "path": "evidence/RUN-0012/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/RUN-0012/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/RUN-0012/result.json",
+      "size_bytes": 361,
+      "sha256": "228a7d42a8047176b345069f57aed14c8c9a762d19852e4a83d3cdc7e8658b4b"
+    },
+    {
+      "path": "evidence/RUN-0012/normalized_evidence.json",
+      "size_bytes": 1939,
+      "sha256": "797f3748b44053f9bd6031831288388f48d1c7c09cea2b62f35c5316e87c871e"
+    },
+    {
+      "path": "evidence/RUN-0012/handshake.txt",
+      "size_bytes": 6475,
+      "sha256": "b8e7caf1b38bb7f2db780a188ddb1be497c221776b4bff3de66e4bde3761e269"
+    },
+    {
+      "path": "evidence/RUN-0012/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "5c539a12d347dcfed36281bf941c327a6fb309a6a28f3af0a8d804c82302c47f"
+    },
+    {
+      "path": "evidence/RUN-0012/config.json",
+      "size_bytes": 161,
+      "sha256": "663c96b9a3fdd06bcadd5c71d6c1d8a7d6b42b11bda2e85316e3987d4f0c3594"
+    },
+    {
+      "path": "evidence/RUN-0012/evidence_summary.txt",
+      "size_bytes": 487,
+      "sha256": "4b38b1ae38bbbc75831238afbfb5ca4aa9b6e01b80a28eab66460eedd15a3fe4"
+    },
+    {
+      "path": "evidence/revalidation/revalidation_index.json",
+      "size_bytes": 5705,
+      "sha256": "2aa57cad62c895279e194173b6af4ace9616cc83a8cbfe3c474823682a7126b0"
+    },
+    {
+      "path": "evidence/revalidation/revalidation_summary.txt",
+      "size_bytes": 520,
+      "sha256": "98274fddad3eecb891e37ff1457c6c240941ad5911303242732861c81b881f98"
+    },
+    {
+      "path": "evidence/RUN-0001/result.json",
+      "size_bytes": 234,
+      "sha256": "a09ec8549ef521e3f72e04cea4f9a385ba045b518ae815008ce28c2ed806b342"
+    },
+    {
+      "path": "evidence/RUN-0001/handshake.txt",
+      "size_bytes": 3135,
+      "sha256": "531a4e1481d4454017c52f915fcc24fffd0267dfa267e70636696b8755eaa751"
+    },
+    {
+      "path": "evidence/RUN-0001/traffic.pcap",
+      "size_bytes": 24576,
+      "sha256": "63e0c0b3288a8f8f8fffb2c4b1d9b19c4bcd47b6aad32786cc15bbf77787d911"
+    },
+    {
+      "path": "evidence/RUN-0001/config.json",
+      "size_bytes": 326,
+      "sha256": "da9269c2cae033d725223f81bb5e129dfcd38c856abebc265c0fc825ac2d801f"
+    },
+    {
+      "path": "evidence/third_review/02_project_evidence_inventory.txt",
+      "size_bytes": 49613,
+      "sha256": "e326344a974bfd705011cbe9dbdcbb58eabb3bc7725b51ef85628c6855efafda"
+    },
+    {
+      "path": "evidence/third_review/01_environment_versions.txt",
+      "size_bytes": 1238,
+      "sha256": "c187bdbebfc152f51355c76e393e9db2fc7d57ffae9350a501bd65084eb05ce0"
+    },
+    {
+      "path": "evidence/RUN-0005/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/RUN-0005/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/RUN-0005/result.json",
+      "size_bytes": 270,
+      "sha256": "9cb74dc08d6387923c2adffba11757cbc8f31d939deae39744e7fdecb2ec53e7"
+    },
+    {
+      "path": "evidence/RUN-0005/handshake.txt",
+      "size_bytes": 6466,
+      "sha256": "bf4bd4927127bb445d04d5807a70558bc16b08a9e2a79ffb685e44f294777ab4"
+    },
+    {
+      "path": "evidence/RUN-0005/traffic.pcap",
+      "size_bytes": 4064,
+      "sha256": "fe73a854e68bba1722ab3cc013af04fc766025650742c1a4916754adbc905fe9"
+    },
+    {
+      "path": "evidence/RUN-0005/config.json",
+      "size_bytes": 107,
+      "sha256": "0ea9d583e481ad9a2322ff152fcb97b88947d3db81eb8f07bfc3cd69c8cfe55c"
+    },
+    {
+      "path": "evidence/DEMO-HYBRID-20261106-120026/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/DEMO-HYBRID-20261106-120026/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/DEMO-HYBRID-20261106-120026/result.json",
+      "size_bytes": 380,
+      "sha256": "6d39db4ecbc4f57759bf9196e2c3936158d32c38d8941de249f0f281a9e775dc"
+    },
+    {
+      "path": "evidence/DEMO-HYBRID-20261106-120026/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/DEMO-HYBRID-20261106-120026/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "af3d60011a17ffea77970087a04545b0316f1ba53f85add7331790d15afb5ef9"
+    },
+    {
+      "path": "evidence/DEMO-HYBRID-20261106-120026/config.json",
+      "size_bytes": 180,
+      "sha256": "b50e02712b12b432151f286180a592bf04cca67be163ba2879c8710bcc05ac77"
+    },
+    {
+      "path": "evidence/RUN-0010/orchestration_manifest.json",
+      "size_bytes": 834,
+      "sha256": "f6de5cafa72133d2d92f4b7ed726c94c18e0b32e3f58c9fdf40f9e30e5a9e5d3"
+    },
+    {
+      "path": "evidence/RUN-0010/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/RUN-0010/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/RUN-0010/result.json",
+      "size_bytes": 358,
+      "sha256": "8fbb9c423491811fc4f1477bc6f7c150bcb0922c126363a3f3f631e4120af5ec"
+    },
+    {
+      "path": "evidence/RUN-0010/normalized_evidence.json",
+      "size_bytes": 1933,
+      "sha256": "daabf7798aae145bbe301b259afa2fc5a492ab336d9dc9aaf8b111a3d8b1bfd5"
+    },
+    {
+      "path": "evidence/RUN-0010/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/RUN-0010/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "7908df7775ad56af247bcaadd39999f9805bb43bb94d2c7720b4e28231770d9a"
+    },
+    {
+      "path": "evidence/RUN-0010/config.json",
+      "size_bytes": 156,
+      "sha256": "8c1beceb03bc4d87c653ba25b5badbae62229ab2de37df1868aabb9737b31681"
+    },
+    {
+      "path": "evidence/RUN-0010/evidence_summary.txt",
+      "size_bytes": 484,
+      "sha256": "5d23a3b63e1da587daf3ef9b7c9d6cc444792bea39ef1b4c85de5bcbffd9934c"
+    },
+    {
+      "path": "evidence/RUN-0015/validation_result.json",
+      "size_bytes": 1521,
+      "sha256": "41477340d2698ea27e830e956b1feafa2e5dfad0b60feca2d97daef5859f584b"
+    },
+    {
+      "path": "evidence/RUN-0015/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/RUN-0015/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/RUN-0015/attack_config.json",
+      "size_bytes": 494,
+      "sha256": "0960362e1a87a18999db9a423f99dbcf1f2796b188bf7a6ba4b4b61119c3d99e"
+    },
+    {
+      "path": "evidence/RUN-0015/validation_summary.txt",
+      "size_bytes": 331,
+      "sha256": "c86c4294084f40f9469f92e68a7c9ab0302db2006734a42806fd8c7ac1e4d718"
+    },
+    {
+      "path": "evidence/RUN-0015/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/RUN-0015/attack_summary.txt",
+      "size_bytes": 155,
+      "sha256": "946300522b46d40fe6369201196997acf94d37d49df07a3d229d028b7910ea5d"
+    },
+    {
+      "path": "evidence/RUN-0015/traffic.pcap",
+      "size_bytes": 4064,
+      "sha256": "77a6e845285a89019b7d93faeef236414bd2224b9649b7bdfffa818a18dcacc2"
+    },
+    {
+      "path": "evidence/RUN-0015/attack_result.json",
+      "size_bytes": 1671,
+      "sha256": "894d73e96d907343e03260caebb40dbd8cf2c02792e59d9ab5dbcce447462578"
+    },
+    {
+      "path": "evidence/RUN-0004/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/RUN-0004/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/RUN-0004/result.json",
+      "size_bytes": 243,
+      "sha256": "5725706265dc059cec7b597bf6f2bdda5333e46c9f53f43212c59235316546e1"
+    },
+    {
+      "path": "evidence/RUN-0004/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/RUN-0004/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "1e13c0b8cd2c65eedd3715b42419cc1d86ec03134f40b2608d6ebb61e0e57968"
+    },
+    {
+      "path": "evidence/RUN-0004/config.json",
+      "size_bytes": 160,
+      "sha256": "7f4d8508bc8c6fd6adf50f3eb26345f8891dca2eeff3cf68b7f0edf1732d5fba"
+    },
+    {
+      "path": "evidence/RUN-0007/validation_result.json",
+      "size_bytes": 1177,
+      "sha256": "de3b02120053897eedffbfe07ec14faef84a8323e412e07ed8e6463fe8357411"
+    },
+    {
+      "path": "evidence/RUN-0007/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/RUN-0007/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/RUN-0007/result.json",
+      "size_bytes": 358,
+      "sha256": "3b683b6a4ebff7989fc954ef2feb90b0a69c1056369c0fa378392f739063a16c"
+    },
+    {
+      "path": "evidence/RUN-0007/validation_summary.txt",
+      "size_bytes": 248,
+      "sha256": "b774a6e8020935267ebc15a59bf0fa2884382737b71207520cca4f6249f1e8a3"
+    },
+    {
+      "path": "evidence/RUN-0007/normalized_evidence.json",
+      "size_bytes": 1933,
+      "sha256": "5857a90fd034804c5d0852a6f35e250cd838c053037d0405eef0a4ed51bb3dff"
+    },
+    {
+      "path": "evidence/RUN-0007/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/RUN-0007/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "5acf297e8ad01ffa31095b6d7c774af98c9beedac28f569f138f9a3d4abf6796"
+    },
+    {
+      "path": "evidence/RUN-0007/config.json",
+      "size_bytes": 156,
+      "sha256": "61845b5d60763804bd1fb549c5c656f0a1130088058e6d6dc3fbdfa7ea4a3346"
+    },
+    {
+      "path": "evidence/RUN-0007/evidence_summary.txt",
+      "size_bytes": 484,
+      "sha256": "7416f53ad19bc55d79e229cb674a9d45e412ed4aeab7e16410c0820a2a3e1389"
+    },
+    {
+      "path": "evidence/RUN-0011/orchestration_manifest.json",
+      "size_bytes": 825,
+      "sha256": "97ede8d62eebb8f5130b5e25b36478e466a6d278bce66d1f44ce5265d3e22d03"
+    },
+    {
+      "path": "evidence/RUN-0011/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/RUN-0011/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/RUN-0011/result.json",
+      "size_bytes": 346,
+      "sha256": "4843e587c65a91a71d983a42f83dfbba3e4cfd369241a48ba6bbde26d0aa4485"
+    },
+    {
+      "path": "evidence/RUN-0011/normalized_evidence.json",
+      "size_bytes": 1909,
+      "sha256": "5d621729e72bbe4902ac64f0df3dc1d73cb97c10308565cea06e3461838ace68"
+    },
+    {
+      "path": "evidence/RUN-0011/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/RUN-0011/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "cc0e9e73532501fa67009f5bd6bd102afa6e574c5395a9f61ca9bf390ac7a8cb"
+    },
+    {
+      "path": "evidence/RUN-0011/config.json",
+      "size_bytes": 152,
+      "sha256": "9bacc7c8c1724c9c7756034bfd9bc9ef7bdf72b780501450379fd16a3bb64ac6"
+    },
+    {
+      "path": "evidence/RUN-0011/evidence_summary.txt",
+      "size_bytes": 472,
+      "sha256": "3382b11530cde114301d256306288c9a04c34876cac2e0817d4fcc6bc12358a9"
+    },
+    {
+      "path": "evidence/RUN-0014/validation_result.json",
+      "size_bytes": 1485,
+      "sha256": "3d06dbda217a719a2b59476fbd40f3cc810a72217064ff70721bdbaf0da5633e"
+    },
+    {
+      "path": "evidence/RUN-0014/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/RUN-0014/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/RUN-0014/attack_config.json",
+      "size_bytes": 488,
+      "sha256": "a378ed03ff85a62ab1700cb6470d55972ecb548682fdfaf294bdabab83817625"
+    },
+    {
+      "path": "evidence/RUN-0014/validation_summary.txt",
+      "size_bytes": 331,
+      "sha256": "8eb6c3095e5f6a5b42c837204471184229e6b05f1be65098802a8bf4f45a40e0"
+    },
+    {
+      "path": "evidence/RUN-0014/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/RUN-0014/attack_summary.txt",
+      "size_bytes": 141,
+      "sha256": "b07dd945c9a62e5bdcab87f879863cbda77b49cb2645c830d262bd472137072e"
+    },
+    {
+      "path": "evidence/RUN-0014/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "3a39e46ff6ff6f4520ec49d34e092f941188f8359980a125d6e321f31470439b"
+    },
+    {
+      "path": "evidence/RUN-0014/attack_result.json",
+      "size_bytes": 1657,
+      "sha256": "f62f2a7908eb04f762f89d3e431a35f83d6d017b4a8a6b08aa47adf250b7ce34"
+    },
+    {
+      "path": "evidence/RUN-0002/handshake.txt",
+      "size_bytes": 246,
+      "sha256": "d66d59375464177d2428d0f5994d294eda29750cb7d28791469b63f38d0a96e3"
+    },
+    {
+      "path": "evidence/RUN-0006/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/RUN-0006/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/RUN-0006/result.json",
+      "size_bytes": 270,
+      "sha256": "bd53283713e2b28063108789f22b5a647a1b8bc3acf9db15cb1487cb9eb35072"
+    },
+    {
+      "path": "evidence/RUN-0006/handshake.txt",
+      "size_bytes": 6466,
+      "sha256": "461ffebd5bd5d183c58ac5e8cbe8ed5d85577c1a1a94e55c652316c61a60f63c"
+    },
+    {
+      "path": "evidence/RUN-0006/traffic.pcap",
+      "size_bytes": 4064,
+      "sha256": "326225271e68c814499747b528ea2a6d76c6384e5d9b586d880170192bd52220"
+    },
+    {
+      "path": "evidence/RUN-0006/config.json",
+      "size_bytes": 107,
+      "sha256": "e1b22821ac438874c1cb6b5afa1870099bbeb9f6b6cd1dfe7f21fc59e38c8a1f"
+    },
+    {
+      "path": "evidence/RUN-0008/validation_result.json",
+      "size_bytes": 1177,
+      "sha256": "608361098880721c6ec7ad327ae2238344f016c59a72be5d6d9c88ec2478e61d"
+    },
+    {
+      "path": "evidence/RUN-0008/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/RUN-0008/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/RUN-0008/result.json",
+      "size_bytes": 346,
+      "sha256": "838eda82cfa6cedef78d35d500f0712a450a5e21898697d4b85dbe212aeecb24"
+    },
+    {
+      "path": "evidence/RUN-0008/validation_summary.txt",
+      "size_bytes": 248,
+      "sha256": "3cbf8c8ce125981a44f1318d19d6cf1b452891a0d88786042c8b167204f05309"
+    },
+    {
+      "path": "evidence/RUN-0008/normalized_evidence.json",
+      "size_bytes": 1909,
+      "sha256": "f20e87174ab165b84cf017c506bba2675779b62aea19f768e46aca0998b8b4af"
+    },
+    {
+      "path": "evidence/RUN-0008/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/RUN-0008/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "3ab36c1ac71821ef55dcb22bb4b74d5490ac3e8c47e03de9eb558a025aded857"
+    },
+    {
+      "path": "evidence/RUN-0008/config.json",
+      "size_bytes": 152,
+      "sha256": "0e9f974c477f977c45dc05f23eedae0c3cf59e624e30f8aeb24d88d5b26c7c2d"
+    },
+    {
+      "path": "evidence/RUN-0008/evidence_summary.txt",
+      "size_bytes": 472,
+      "sha256": "2d7ad4ad0cf9cbba477cccb1db75331bb17a9975e88565cf5594cda79b8d09fa"
+    },
+    {
+      "path": "evidence/RUN-0009/validation_result.json",
+      "size_bytes": 1198,
+      "sha256": "a5eb4d7b2a0a18e275d079a4c6e13556a211d9ff9cfd66725ce1f62e35bdd274"
+    },
+    {
+      "path": "evidence/RUN-0009/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/RUN-0009/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/RUN-0009/result.json",
+      "size_bytes": 361,
+      "sha256": "d5bfedffe404c26ac10f812061603b4fbcd02f214288aa4e744a74f8e8f5c44b"
+    },
+    {
+      "path": "evidence/RUN-0009/validation_summary.txt",
+      "size_bytes": 248,
+      "sha256": "4fd9e59d12d26052c78911d6f7610d7461f9678ec5a6d4a6806c7cc8f084fc20"
+    },
+    {
+      "path": "evidence/RUN-0009/normalized_evidence.json",
+      "size_bytes": 1939,
+      "sha256": "62a078109fbb483a830070f1ef82e26894d0dd4a41a7ec0e8dbf278c6c4f5202"
+    },
+    {
+      "path": "evidence/RUN-0009/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/RUN-0009/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "686b6ecc045410fa1fc788898d06e3bc064c402a8a7ac29effcfaf26a056b063"
+    },
+    {
+      "path": "evidence/RUN-0009/config.json",
+      "size_bytes": 161,
+      "sha256": "e1815a30feec5a0a903673bc19612b7c3e5cc9b10e1386bfcd053c8eeb17db51"
+    },
+    {
+      "path": "evidence/RUN-0009/evidence_summary.txt",
+      "size_bytes": 487,
+      "sha256": "553c56fea3bebf27ce16abd6ffe263fe937c06242b857fb64aa435ed35ccd030"
+    },
+    {
+      "path": "evidence/mitigation/RUN-0014_mitigation.json",
+      "size_bytes": 717,
+      "sha256": "e7e1ab55d7881f30674db9746a71bd4206f42df8512b9d6a05add94f1f4a04a3"
+    },
+    {
+      "path": "evidence/mitigation/mitigation_index.json",
+      "size_bytes": 2883,
+      "sha256": "b07abeaeca876d8138a30b2d78509ef896841b6da450fc4b8be3c4fbae9a2bb3"
+    },
+    {
+      "path": "evidence/mitigation/hybrid_only_enforcement_profile.json",
+      "size_bytes": 315,
+      "sha256": "2621a527552b6e5be9741b33ab6f19dec5d309a5218029d052106bffbf8d1135"
+    },
+    {
+      "path": "evidence/mitigation/RUN-0015_mitigation.json",
+      "size_bytes": 720,
+      "sha256": "0cfbe38b7f114099b543a80a53caf646c60e644e8933b297b4a32212460fbb4d"
+    },
+    {
+      "path": "evidence/mitigation/RUN-0013_mitigation.json",
+      "size_bytes": 715,
+      "sha256": "6b46715d12b208d0b2a7ffa1abc74ba7bb32b0e143626d17e70d13a7e065ef88"
+    },
+    {
+      "path": "evidence/mitigation/mitigation_summary.txt",
+      "size_bytes": 644,
+      "sha256": "76c293ad0ffb1636273846d4d0296b1f29ead26aedc406bfd9045bfb880aaa6e"
+    },
+    {
+      "path": "evidence/RUN-0013/validation_result.json",
+      "size_bytes": 1489,
+      "sha256": "623250227026ad3b247b68116bed9be1bcbb3e9b5a8393f421e84719c48c8373"
+    },
+    {
+      "path": "evidence/RUN-0013/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/RUN-0013/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/RUN-0013/attack_config.json",
+      "size_bytes": 491,
+      "sha256": "7b558b13470f19c90f33f480712ca70f970b10d0a56cee2d1337eaa5112a87fb"
+    },
+    {
+      "path": "evidence/RUN-0013/validation_summary.txt",
+      "size_bytes": 331,
+      "sha256": "04d846e7b22ed48b7120887cbbf6b0d805176afc2b16a1b72382185c3712262a"
+    },
+    {
+      "path": "evidence/RUN-0013/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/RUN-0013/attack_summary.txt",
+      "size_bytes": 143,
+      "sha256": "8ea690cde8f1b2259f4c0501c2ef6f412b5d7ee32859ffcd0faa94971be19957"
+    },
+    {
+      "path": "evidence/RUN-0013/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "df0301eb73f0f7e73735d2428bf6b8b395c7c6727c43a73a333fdf1df6c4cba8"
+    },
+    {
+      "path": "evidence/RUN-0013/attack_result.json",
+      "size_bytes": 1659,
+      "sha256": "bbcb0356cc3235f439b44a3dbb00c6b9b719459351dc4f4a4046abd77a9e7d6d"
+    },
+    {
+      "path": "evidence/RUN-0003/handshake.txt",
+      "size_bytes": 246,
+      "sha256": "ae8aba45ee9dc5ed1034734a40788fc617e95dac81473daea3ec18158c63ce6b"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0001/revalidation_config.json",
+      "size_bytes": 305,
+      "sha256": "90435b1e94e284515c364ece583cd06d723517045ef2b2a909a8441fdbbdf1a5"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0001/server.log",
+      "size_bytes": 265,
+      "sha256": "c047094a07de73b82b91e8e560e596d68258baae4b0e0118a8d4df2ef2b53308"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0001/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "685d67292db00874288e92917f8213ddf21bb3f9bea64db49b15a936f4ee632d"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0001/handshake.txt",
+      "size_bytes": 570,
+      "sha256": "dbaacc14085bfb9c7328949b9b883299ddd95d153bf04dccd3455f3d602760b6"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0001/revalidation_result.json",
+      "size_bytes": 1620,
+      "sha256": "3aa23b38c154282d91bb958befba74e55baa3f24d8a8383201df3d3f67892cf8"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0001/traffic.pcap",
+      "size_bytes": 1093,
+      "sha256": "9db505e55c6feee61623d0443ebbaa33a02ddf30d895c340d879bed80acd7800"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0003/revalidation_config.json",
+      "size_bytes": 307,
+      "sha256": "a90e2dafaffddbc1b75f83338dee94d55bfe32e9bc6c74eedbc9e9888464c348"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0003/server.log",
+      "size_bytes": 265,
+      "sha256": "a58fe1a36a29d605ec27526af0c35aba75ae89c30416ad055a3800c3354d1777"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0003/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "685d67292db00874288e92917f8213ddf21bb3f9bea64db49b15a936f4ee632d"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0003/handshake.txt",
+      "size_bytes": 570,
+      "sha256": "ccc7dbda36afa5bfe33eb5dc01d6bfd90745391542ddd283a2f632902fa3b3b9"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0003/revalidation_result.json",
+      "size_bytes": 1622,
+      "sha256": "f8f0c819591538a41191ced75ed7b531460de9b0f87171fd5797405360d0d51e"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0003/traffic.pcap",
+      "size_bytes": 1093,
+      "sha256": "5d4bf2da56fd72908df73e07fe7ab6408d72b0b6a6acb440d1d44d85579a3091"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0002/revalidation_config.json",
+      "size_bytes": 304,
+      "sha256": "6b5b346684080c59f5789b2b8704dd95fab8c0fef83b18408e437da7edcaedfe"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0002/server.log",
+      "size_bytes": 265,
+      "sha256": "2702be8d26ed383991e1429dde4afff13fc55957a36e437ec0f63c81245dea84"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0002/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "685d67292db00874288e92917f8213ddf21bb3f9bea64db49b15a936f4ee632d"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0002/handshake.txt",
+      "size_bytes": 570,
+      "sha256": "c8341b1467cf0c55b351536f78af01e26c552222ec611471a933234897a1dbb4"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0002/revalidation_result.json",
+      "size_bytes": 1619,
+      "sha256": "7a9f11ab6b1a09ff777cac844dd49688b675da480200de500218febfc8cb43bf"
+    },
+    {
+      "path": "evidence/revalidation/REVAL-0002/traffic.pcap",
+      "size_bytes": 1093,
+      "sha256": "79f512b7d3837d03408aaefdcac84c5328243ed22952429586722d8dd8ba295d"
+    }
+  ],
+  "scope": {
+    "baseline_configurations": 3,
+    "attack_scenarios": 3,
+    "mitigation_scenarios": 3,
+    "revalidation_scenarios": 3,
+    "total_selected_scenarios": 9,
+    "statement": "Metrics reflect the selected controlled TLS 1.3 hybrid-PQC transition experiments."
+  },
+  "overall_status": "PASS"
+}

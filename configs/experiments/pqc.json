@@ -1,0 +1,13 @@
+{
+  "experiment": {
+    "name": "TLS 1.3 Post-Quantum Baseline",
+    "mode": "pqc",
+    "expected": {
+      "protocol": "TLSv1.3",
+      "key_exchange": "MLKEM768",
+      "certificate_validation": "PASS",
+      "handshake": "SUCCESS",
+      "attack": "NONE"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+run_id,category,scenario,protocol,key_exchange,handshake,certificate_validation,pcap_size_bytes,pcap_packets,status,observed_key_exchange,detection,finding,policy_violation,validation_status,security_decision,action,connection_behavior,required_key_exchange,allow_classical_fallback,allow_pqc_only,experiment_id,expected_result,observed_result,rejection_detected,mitigation_effective
+RUN-0007,baseline,classical,TLSv1.3,X25519,SUCCESS,PASS,3982,15,PASS,,,,,,,,,,,,,,,,
+RUN-0008,baseline,pqc,TLSv1.3,MLKEM768,SUCCESS,PASS,6182,15,PASS,,,,,,,,,,,,,,,,
+RUN-0009,baseline,hybrid,TLSv1.3,X25519MLKEM768,SUCCESS,PASS,6328,16,PASS,,,,,,,,,,,,,,,,
+RUN-0013,attack,downgrade,,,,,3982,15,DETECTED,X25519,DETECTED,DOWNGRADE_DETECTED,True,PASS,CONTROLLED_VIOLATION_CONFIRMED,,,,,,,,,,
+RUN-0014,attack,fallback,,,,,3982,15,DETECTED,X25519,DETECTED,FALLBACK_DETECTED,True,PASS,CONTROLLED_VIOLATION_CONFIRMED,,,,,,,,,,
+RUN-0015,attack,negotiation,,,,,4064,16,DETECTED,X25519,DETECTED,NEGOTIATION_POLICY_VIOLATION,True,PASS,CONTROLLED_VIOLATION_CONFIRMED,,,,,,,,,,
+RUN-0013,mitigation,downgrade,,,,,,,APPLIED,,,,,,,REJECT_NON_HYBRID,REJECT_CONNECTION,X25519MLKEM768,False,False,,,,,
+RUN-0014,mitigation,fallback,,,,,,,APPLIED,,,,,,,REJECT_NON_HYBRID,REJECT_CONNECTION,X25519MLKEM768,False,False,,,,,
+RUN-0015,mitigation,negotiation,,,,,,,APPLIED,,,,,,,REJECT_NON_HYBRID,REJECT_CONNECTION,X25519MLKEM768,False,False,,,,,
+,revalidation,downgrade,,,REJECTED,,,10,EFFECTIVE,,,,,,MITIGATION_EFFECTIVE,,,,,,REVAL-0001,HANDSHAKE_REJECTED,HANDSHAKE_REJECTED,True,True
+,revalidation,fallback,,,REJECTED,,,10,EFFECTIVE,,,,,,MITIGATION_EFFECTIVE,,,,,,REVAL-0002,HANDSHAKE_REJECTED,HANDSHAKE_REJECTED,True,True
+,revalidation,negotiation,,,REJECTED,,,10,EFFECTIVE,,,,,,MITIGATION_EFFECTIVE,,,,,,REVAL-0003,HANDSHAKE_REJECTED,HANDSHAKE_REJECTED,True,True

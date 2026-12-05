@@ -1,0 +1,142 @@
+{
+    "project": "Security Assurance of Hybrid Post-Quantum Cryptographic Protocols During Protocol Transitions",
+    "phase": "Phase 13 \u2014 Final Validation",
+    "generated_at_utc": "2026-12-01T18:10:44.982908+00:00",
+    "benchmark": {
+        "measurement_attempts": 90,
+        "validated_successes": 90,
+        "failed_or_unvalidated_attempts": 0,
+        "repetitions_per_configuration": 30,
+        "latency_mean_ms": {
+            "classical": 42.0339,
+            "pqc": 40.9604,
+            "hybrid": 43.7183
+        },
+        "mean_pcap_bytes": {
+            "classical": 4009.33,
+            "pqc": 6228.47,
+            "hybrid": 6281.53
+        },
+        "latency_scope": "Client process elapsed time, including session completion overhead; not pure cryptographic computation time."
+    },
+    "statistical_analysis": {
+        "friedman_statistic": 1.3999999999999773,
+        "friedman_p_value": 0.4965853037914151,
+        "overall_significant_at_0_05": false,
+        "pairwise_tests": [
+            {
+                "comparison": "classical - pqc",
+                "mean_paired_difference_ms": 1.0735233333333336,
+                "median_paired_difference_ms": 0.011149999999998883,
+                "paired_difference_95_ci_ms": [
+                    -7.548143262959574,
+                    9.695189929626242
+                ],
+                "wilcoxon_statistic": 219.0,
+                "raw_p_value": 0.7921590935438871,
+                "holm_adjusted_p_value": 1.0,
+                "significant_at_0_05": false
+            },
+            {
+                "comparison": "classical - hybrid",
+                "mean_paired_difference_ms": -1.6843999999999995,
+                "median_paired_difference_ms": 1.6249000000000002,
+                "paired_difference_95_ci_ms": [
+                    -11.660052670568161,
+                    8.291252670568161
+                ],
+                "wilcoxon_statistic": 211.0,
+                "raw_p_value": 0.6701805889606476,
+                "holm_adjusted_p_value": 1.0,
+                "significant_at_0_05": false
+            },
+            {
+                "comparison": "pqc - hybrid",
+                "mean_paired_difference_ms": -2.757923333333333,
+                "median_paired_difference_ms": 2.7112500000000015,
+                "paired_difference_95_ci_ms": [
+                    -12.372738005267943,
+                    6.856891338601278
+                ],
+                "wilcoxon_statistic": 169.0,
+                "raw_p_value": 0.19807579927146435,
+                "holm_adjusted_p_value": 0.594227397814393,
+                "significant_at_0_05": false
+            }
+        ],
+        "conclusion": "No statistically significant latency difference detected among the three configurations."
+    },
+    "temporal_drift": {
+        "classical": {
+            "first_10_mean_ms": 28.784019999999998,
+            "last_10_mean_ms": 52.224740000000004,
+            "mean_change_ms": 23.440720000000006,
+            "first_10_median_ms": 25.91805,
+            "last_10_median_ms": 50.3227,
+            "spearman_rho": 0.4905450500556173,
+            "spearman_p_value": 0.005920368416977617
+        },
+        "pqc": {
+            "first_10_mean_ms": 24.67488,
+            "last_10_mean_ms": 56.4954,
+            "mean_change_ms": 31.820519999999995,
+            "first_10_median_ms": 24.1431,
+            "last_10_median_ms": 53.98555,
+            "spearman_rho": 0.7406006674082313,
+            "spearman_p_value": 2.8774939766470287e-06
+        },
+        "hybrid": {
+            "first_10_mean_ms": 22.8739,
+            "last_10_mean_ms": 59.96076,
+            "mean_change_ms": 37.08686,
+            "first_10_median_ms": 24.177599999999998,
+            "last_10_median_ms": 54.74445,
+            "spearman_rho": 0.6271412680756396,
+            "spearman_p_value": 0.00020823914016523292
+        }
+    },
+    "security_validation": {
+        "baseline_passed": 3,
+        "baseline_tested": 3,
+        "attack_scenarios_detected": 3,
+        "attack_scenarios_tested": 3,
+        "attack_types": [
+            "downgrade",
+            "fallback",
+            "negotiation"
+        ],
+        "source": "Phase 9 metrics"
+    },
+    "mitigation_validation": {
+        "mitigations_applied": 3,
+        "mitigation_scenarios": 3,
+        "revalidations_effective": 3,
+        "revalidation_scenarios": 3,
+        "required_key_exchange": "X25519MLKEM768",
+        "classical_fallback": "DISABLED",
+        "pqc_only_fallback": "DISABLED"
+    },
+    "phase12_assurance": {
+        "assurance_pass": 6,
+        "policy_violation_confirmed": 3,
+        "mitigation_effective": 3,
+        "ml_status": "ML_UNAVAILABLE",
+        "ml_live_inference_claimed": false
+    },
+    "evidence_integrity": {
+        "algorithm": "SHA-256",
+        "inventory_entries": 670,
+        "verified": 670,
+        "missing": [],
+        "mismatched": [],
+        "verification_pass": true
+    },
+    "reporting_limitations": [
+        "Phase 9 scope.total_selected_scenarios reports 9 although 12 result records are listed across baseline, attack, mitigation and revalidation categories.",
+        "Benchmark was performed in a KVM virtual machine.",
+        "Latency increased over repetitions in all three configurations.",
+        "PCAP file size is not pure TLS payload overhead.",
+        "ML inference remains unavailable without a verified feature extraction pipeline and valid feature input.",
+        "The SHA-256 inventory is a newly generated baseline; verification confirms consistency against that inventory, not historical authenticity."
+    ]
+}

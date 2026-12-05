@@ -1,0 +1,45 @@
+EXPERIMENT: WITHOUT TRAFFIC-VOLUME FEATURES
+
+Objective:
+Evaluate whether traffic-volume and duration features contribute
+to scenario-specific false positives.
+
+Dataset:
+CIC-PQC_OAV v1
+Feature set: C - Conservative behaviour
+Split: Scenario-held-out
+Model: Gradient Boosting
+Random state: 42
+
+Removed features:
+- e2c_total_bytes
+- e2_client_record_len
+- e6b_flow_duration_ms
+
+Validation results:
+Precision: 0.1667
+Recall: 0.0010
+F1: 0.0020
+PR-AUC: 0.1248
+ROC-AUC: 0.5022
+
+Confusion matrix:
+TN: 6995
+FP: 5
+FN: 999
+TP: 1
+
+Interpretation:
+Removing traffic-volume features substantially reduced false
+positives but also caused anomaly detection performance to collapse.
+The result suggests that these features contain considerable
+predictive information in the dataset.
+
+Limitation:
+This experiment does not establish that traffic-volume features
+are inherently unreliable. Further scenario-level and feature-level
+analysis is required.
+
+Status:
+Diagnostic experiment completed.
+Not selected as the final model.

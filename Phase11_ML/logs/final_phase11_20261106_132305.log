@@ -1,0 +1,273 @@
+
+==========================================
+RUNNING: Model training and feature-set comparison
+==========================================
+
+============================================================
+FEATURE SET A
+============================================================
+Training records: 24010
+Validation records: 8000
+Testing records: 8000
+Features: 32
+
+Training Logistic_Regression...
+Validation PR-AUC: 0.5878
+Validation ROC-AUC: 0.7500
+Validation F1: 0.2000
+
+Training Random_Forest...
+Validation PR-AUC: 0.5898
+Validation ROC-AUC: 0.7044
+Validation F1: 0.2000
+
+Training Gradient_Boosting...
+Validation PR-AUC: 0.6137
+Validation ROC-AUC: 0.7367
+Validation F1: 0.6649
+
+Selected model: Gradient_Boosting
+Validation PR-AUC: 0.6137
+
+Evaluating selected model on test data...
+
+Test results:
+Precision: 1.0000
+Recall: 0.5010
+F1-score: 0.6676
+ROC-AUC: 1.0000
+PR-AUC: 1.0000
+False Positive Rate: 0.0000
+Confusion Matrix: TN=7000, FP=0, FN=499, TP=501
+
+============================================================
+FEATURE SET B
+============================================================
+Training records: 24010
+Validation records: 8000
+Testing records: 8000
+Features: 29
+
+Training Logistic_Regression...
+Validation PR-AUC: 0.5878
+Validation ROC-AUC: 0.7500
+Validation F1: 0.2000
+
+Training Random_Forest...
+Validation PR-AUC: 0.5661
+Validation ROC-AUC: 0.5882
+Validation F1: 0.2000
+
+Training Gradient_Boosting...
+Validation PR-AUC: 0.6137
+Validation ROC-AUC: 0.7367
+Validation F1: 0.6649
+
+Selected model: Gradient_Boosting
+Validation PR-AUC: 0.6137
+
+Evaluating selected model on test data...
+
+Test results:
+Precision: 1.0000
+Recall: 0.5010
+F1-score: 0.6676
+ROC-AUC: 1.0000
+PR-AUC: 1.0000
+False Positive Rate: 0.0000
+Confusion Matrix: TN=7000, FP=0, FN=499, TP=501
+
+============================================================
+FEATURE SET C
+============================================================
+Training records: 24010
+Validation records: 8000
+Testing records: 8000
+Features: 13
+
+Training Logistic_Regression...
+Validation PR-AUC: 0.5878
+Validation ROC-AUC: 0.7500
+Validation F1: 0.2000
+
+Training Random_Forest...
+Validation PR-AUC: 0.5965
+Validation ROC-AUC: 0.7494
+Validation F1: 0.2000
+
+Training Gradient_Boosting...
+Validation PR-AUC: 0.6070
+Validation ROC-AUC: 0.7338
+Validation F1: 0.3492
+
+Selected model: Gradient_Boosting
+Validation PR-AUC: 0.607
+
+Evaluating selected model on test data...
+
+Test results:
+Precision: 1.0000
+Recall: 1.0000
+F1-score: 1.0000
+ROC-AUC: 1.0000
+PR-AUC: 1.0000
+False Positive Rate: 0.0000
+Confusion Matrix: TN=7000, FP=0, FN=0, TP=1000
+
+============================================================
+PHASE 11 EXPERIMENT COMPLETED
+============================================================
+
+Validation comparison:
+Feature_Set               Model  Validation_PR_AUC  Validation_ROC_AUC  Validation_F1
+          A Logistic_Regression           0.587808            0.750000       0.200000
+          A       Random_Forest           0.589755            0.704422       0.200000
+          A   Gradient_Boosting           0.613715            0.736657       0.664894
+          B Logistic_Regression           0.587808            0.750000       0.200000
+          B       Random_Forest           0.566090            0.588243       0.200000
+          B   Gradient_Boosting           0.613715            0.736657       0.664894
+          C Logistic_Regression           0.587808            0.750000       0.200000
+          C       Random_Forest           0.596513            0.749397       0.200000
+          C   Gradient_Boosting           0.606951            0.733786       0.349230
+
+Selected-model test results:
+Feature_Set    Selected_Model  Test_Precision  Test_Recall  Test_F1  Test_ROC_AUC  Test_PR_AUC  False_Positive_Rate  Inference_Time_Seconds   TN  FP  FN   TP
+          A Gradient_Boosting             1.0        0.501 0.667555           1.0          1.0                  0.0                0.010199 7000   0 499  501
+          B Gradient_Boosting             1.0        0.501 0.667555           1.0          1.0                  0.0                0.009839 7000   0 499  501
+          C Gradient_Boosting             1.0        1.000 1.000000           1.0          1.0                  0.0                0.007041 7000   0   0 1000
+
+Results saved in: /home/nisayyy/hybrid-pqc-security/Phase11_ML/results
+Models saved in: /home/nisayyy/hybrid-pqc-security/Phase11_ML/models
+STATUS: SUCCESS
+
+==========================================
+RUNNING: Ablation: without traffic volume
+==========================================
+
+VALIDATION RESULTS — WITHOUT TRAFFIC VOLUME
+=======================================================
+Features used: 10
+Precision: 0.1667
+Recall:    0.0010
+F1:        0.0020
+PR-AUC:    0.1248
+ROC-AUC:   0.5022
+TN=6995, FP=5, FN=999, TP=1
+
+PER-SCENARIO RESULTS
+net_high_jitter_classic actual= 1 predicted anomalies= 0 records= 500
+normal_mlkem1024_mldsa65_cert actual= 0 predicted anomalies= 0 records= 3500
+normal_mlkem768_rsa_cert actual= 0 predicted anomalies= 5 records= 3500
+threat_data_exfil actual= 1 predicted anomalies= 1 records= 500
+
+Experimental model saved: Phase11_ML/models/experiment_without_traffic_volume.joblib
+STATUS: SUCCESS
+
+==========================================
+RUNNING: Ablation: without algorithm identity
+==========================================
+
+VALIDATION RESULTS — WITHOUT ALGORITHM IDENTITY
+=======================================================
+Features used: 7
+Precision: 0.2138
+Recall:    0.9520
+F1:        0.3492
+PR-AUC:    0.9581
+ROC-AUC:   0.9563
+TN=3500, FP=3500, FN=48, TP=952
+
+PER-SCENARIO RESULTS
+net_high_jitter_classic actual= 1 predicted anomalies= 452 records= 500
+normal_mlkem1024_mldsa65_cert actual= 0 predicted anomalies= 0 records= 3500
+normal_mlkem768_rsa_cert actual= 0 predicted anomalies= 3500 records= 3500
+threat_data_exfil actual= 1 predicted anomalies= 500 records= 500
+
+Experimental model saved: Phase11_ML/models/experiment_without_algorithm_identity.joblib
+STATUS: SUCCESS
+
+==========================================
+RUNNING: Five-fold scenario-group cross-validation
+==========================================
+5-FOLD SCENARIO-GROUP CROSS-VALIDATION
+=================================================================
+
+FOLD 1
+Validation scenarios: 5
+Scenario overlap: 0
+PR-AUC: 0.1395
+ROC-AUC: 0.5044
+Precision: 0.7692
+Recall: 0.0099
+F1: 0.0196
+TN=6997, FP=3, FN=1000, TP=10
+
+FOLD 2
+Validation scenarios: 4
+Scenario overlap: 0
+PR-AUC: 1.0000
+ROC-AUC: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+F1: 1.0000
+TN=7000, FP=0, FN=0, TP=1000
+
+FOLD 3
+Validation scenarios: 4
+Scenario overlap: 0
+PR-AUC: 1.0000
+ROC-AUC: 1.0000
+Precision: 0.2222
+Recall: 1.0000
+F1: 0.3636
+TN=3500, FP=3500, FN=0, TP=1000
+
+FOLD 4
+Validation scenarios: 4
+Scenario overlap: 0
+PR-AUC: 0.9971
+ROC-AUC: 0.9996
+Precision: 1.0000
+Recall: 0.5000
+F1: 0.6667
+TN=7000, FP=0, FN=500, TP=500
+
+FOLD 5
+Validation scenarios: 4
+Scenario overlap: 0
+PR-AUC: 0.5743
+ROC-AUC: 0.6372
+Precision: 1.0000
+Recall: 0.5120
+F1: 0.6772
+TN=7000, FP=0, FN=488, TP=512
+
+=================================================================
+CROSS-VALIDATION SUMMARY
+=================================================================
+precision: 0.7983 +/- 0.3372
+recall: 0.6044 +/- 0.4141
+f1: 0.5454 +/- 0.3702
+pr_auc: 0.7422 +/- 0.3838
+roc_auc: 0.8282 +/- 0.2397
+
+Saved:
+Phase11_ML/results/scenario_group_cv_metrics.csv
+Phase11_ML/results/scenario_group_cv_predictions.csv
+STATUS: SUCCESS
+
+==========================================
+PHASE 11 EXPERIMENTS FINISHED
+==========================================
+
+RESULT FILES:
+Phase11_ML/models/best_model_feature_set_A.joblib
+Phase11_ML/models/best_model_feature_set_B.joblib
+Phase11_ML/models/best_model_feature_set_C.joblib
+Phase11_ML/models/experiment_without_algorithm_identity.joblib
+Phase11_ML/models/experiment_without_traffic_volume.joblib
+Phase11_ML/results/experiment_summary.json
+Phase11_ML/results/scenario_group_cv_metrics.csv
+Phase11_ML/results/scenario_group_cv_predictions.csv
+Phase11_ML/results/selected_models_test_results.csv
+Phase11_ML/results/validation_model_comparison.csv

@@ -1,0 +1,17 @@
+{
+  "attack": {
+    "id": "ATTACK-DOWNGRADE-001",
+    "name": "Controlled Hybrid-to-Classical Downgrade",
+    "type": "downgrade",
+    "expected_policy": {
+      "required_protocol": "TLSv1.3",
+      "required_key_exchange": "X25519MLKEM768",
+      "allow_classical_fallback": false
+    },
+    "attack_condition": {
+      "server_group": "X25519",
+      "client_group": "X25519",
+      "policy_group": "X25519MLKEM768"
+    }
+  }
+}

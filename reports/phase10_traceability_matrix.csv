@@ -1,0 +1,4 @@
+attack_run,scenario,validation_artifact,mitigation_artifact,revalidation_run,revalidation_artifact,final_security_state
+RUN-0013,downgrade,evidence/RUN-0013/validation_result.json,evidence/mitigation/RUN-0013_mitigation.json,REVAL-0001,evidence/revalidation/REVAL-0001/revalidation_result.json,NON-HYBRID REJECTED
+RUN-0014,fallback,evidence/RUN-0014/validation_result.json,evidence/mitigation/RUN-0014_mitigation.json,REVAL-0002,evidence/revalidation/REVAL-0002/revalidation_result.json,NON-HYBRID REJECTED
+RUN-0015,negotiation,evidence/RUN-0015/validation_result.json,evidence/mitigation/RUN-0015_mitigation.json,REVAL-0003,evidence/revalidation/REVAL-0003/revalidation_result.json,NON-HYBRID REJECTED

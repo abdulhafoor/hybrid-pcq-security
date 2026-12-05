@@ -1,0 +1,36 @@
+{
+  "policy_version": "1.0",
+  "name": "Hybrid PQC Transition Security Policy",
+
+  "baseline_requirements": {
+    "protocol": "TLSv1.3",
+    "certificate_validation": "PASS",
+    "handshake": "SUCCESS",
+    "pcap_required": true
+  },
+
+  "modes": {
+    "classical": {
+      "required_key_exchange": "X25519"
+    },
+
+    "pqc": {
+      "required_key_exchange": "MLKEM768"
+    },
+
+    "hybrid": {
+      "required_key_exchange": "X25519MLKEM768"
+    }
+  },
+
+  "transition_policy": {
+    "required_hybrid_key_exchange": "X25519MLKEM768",
+    "allow_classical_fallback": false
+  },
+
+  "attack_expectations": {
+    "downgrade": "DOWNGRADE_DETECTED",
+    "fallback": "FALLBACK_DETECTED",
+    "negotiation": "NEGOTIATION_POLICY_VIOLATION"
+  }
+}

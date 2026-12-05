@@ -1,0 +1,30 @@
+{
+  "policy_version": "1.0",
+  "name": "Hybrid PQC Transition Mitigation Policy",
+
+  "required_key_exchange": "X25519MLKEM768",
+
+  "mitigation_actions": {
+    "downgrade": {
+      "action": "REJECT_NON_HYBRID",
+      "reason": "Prevent classical downgrade from hybrid negotiation"
+    },
+
+    "fallback": {
+      "action": "REJECT_NON_HYBRID",
+      "reason": "Prevent fallback from hybrid to classical key exchange"
+    },
+
+    "negotiation": {
+      "action": "REJECT_NON_HYBRID",
+      "reason": "Reject negotiation that does not satisfy hybrid policy"
+    }
+  },
+
+  "enforcement": {
+    "tls_protocol": "TLSv1.3",
+    "required_group": "X25519MLKEM768",
+    "allow_classical_fallback": false,
+    "allow_pqc_only": false
+  }
+}

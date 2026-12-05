@@ -1,0 +1,71 @@
+PHASE 11 - FEATURE-LABEL AMBIGUITY AUDIT
+
+Project:
+Security Assurance of Hybrid Post-Quantum Cryptographic Protocols
+During Protocol Transitions
+
+Dataset:
+CIC-PQC_OAV v1
+
+Feature set:
+C - Conservative behaviour (13 features)
+
+Scenarios investigated:
+1. anomaly_hybrid_pki (label 1)
+2. normal_mlkem768_rsa_cert (label 0)
+
+OBJECTIVE
+Investigate whether identical observable feature vectors occur
+with contradictory labels across the two scenarios.
+
+RESULTS
+Anomaly records: 500
+Normal records: 3500
+Total records: 4000
+
+Unique anomaly feature vectors: 493
+Unique normal feature vectors: 3082
+Shared unique feature vectors: 105
+
+Anomaly records involved in overlap: 110
+Normal records involved in overlap: 126
+Total records involved: 236
+
+THEORETICAL AMBIGUITY LOWER BOUND
+Shared conflicting vectors: 105
+Minimum unavoidable classification errors: 105
+Minimum error rate: 2.6250%
+Maximum achievable accuracy: 97.3750%
+
+INTERPRETATION
+Identical 13-feature inputs occur with contradictory labels.
+A deterministic classifier using only these features cannot
+assign both labels correctly for an identical input.
+
+This indicates that the current feature representation does not
+capture all information distinguishing the investigated scenarios.
+
+LIMITATIONS
+The theoretical accuracy bound applies only to the 4000 records
+from these two scenarios. It is not a universal accuracy ceiling
+for the full dataset.
+
+The contradictory labels do not independently establish that
+the original dataset labels are incorrect.
+
+RESEARCH IMPLICATION
+Investigate additional protocol-level evidence, including:
+- Offered and negotiated key-share groups
+- Negotiation and fallback outcomes
+- Downgrade detection evidence
+- Certificate validation outcomes
+- Handshake failure reasons
+- Cryptographic policy violations
+
+CONCLUSION
+The current ML feature representation has an identifiable
+limitation for distinguishing the investigated scenarios.
+Protocol-level evidence should complement behavioural ML.
+
+STATUS:
+Completed - diagnostic finding.

@@ -1,0 +1,3357 @@
+{
+  "generated_at": "2026-12-02T17:07:17.918394+00:00",
+  "algorithm": "SHA-256",
+  "files_hashed": 670,
+  "files": [
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/benchmark_manifest.json",
+      "size_bytes": 10691,
+      "sha256": "e2279ba8e9549bdcb293355febcd4a6e85a90b0ce405ccf4e4cb17cd487c9133"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/benchmark_summary.json",
+      "size_bytes": 2937,
+      "sha256": "bf8fba349808722b0af26a09b8263b0762eee756572a0d2e8f6259170923f7f9"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/phase13_2_inferential_report.json",
+      "size_bytes": 2700,
+      "sha256": "d7ef9fdad067528adedfd1490573c20824a90ca13dda3652cf8920e6d39bb7f1"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/benchmark_summary.csv",
+      "size_bytes": 417,
+      "sha256": "3d7d9dd3fd0822562e1a2561e465f9c4db7c0356a90791dd670e31c101398dd4"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/benchmark_runs.csv",
+      "size_bytes": 29898,
+      "sha256": "6b08f173312000b0433713d18b9156164313089c5ee10084a61e58b8fc4f887e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/phase13_2_1/temporal_drift_report.json",
+      "size_bytes": 1533,
+      "sha256": "2e8606a88fadc251d7f8bb13dab4f9f2586caa1548fd88a7edd4ffe888529a48"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-002/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "a50993b8f61ea0be7256b5eb521c0bafc58044ce1a24184d564db44689a862b2"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-002/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-002/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-002/result.json",
+      "size_bytes": 434,
+      "sha256": "4a3bf8c6b013aab6d28661bc53e88d3e5b5d27ef0af2f1977a0a38152675b5a4"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-002/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-002/traffic.pcap",
+      "size_bytes": 4064,
+      "sha256": "9f94f89b39d8ffa45bf6d37230024e675cec9b9c4086a67e65cef13a10a9eb9d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-002/config.json",
+      "size_bytes": 188,
+      "sha256": "388c3c0bdbceb87044c7ff6913936d3d019188ca20342ea16441abf639cdb5f8"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-027/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "155001d3ca88f3d2420b32e52051199c3e693215b98b609432d3b900a0703741"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-027/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-027/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-027/result.json",
+      "size_bytes": 434,
+      "sha256": "4a7bc18019cecac312237f95bd0fc2ce69e35c22d133bb3487174d0837001243"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-027/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-027/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "d8db67658a358cee123cd1b26117ce044f34787e64a3fe97f9728bc78c05f4af"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-027/config.json",
+      "size_bytes": 188,
+      "sha256": "f8f5dae705ee3de7c91852f3d9ef9c4db332e906cea35eb0312983abd69c1f36"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-081/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "7c348dae89aa074d8e43f776ce8dae0ea31ee9bed9cdda3d7ade58e204302f3d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-081/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-081/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-081/result.json",
+      "size_bytes": 434,
+      "sha256": "9ee00088004b1bb729d97683671c556af2cef9571eb80752a25d9e75803aa901"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-081/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-081/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "59ae4b76748bfa3f822dd4d198e30a74fd3809b3fc08f3be46f37616988466b5"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-081/config.json",
+      "size_bytes": 190,
+      "sha256": "79e1c3c70d6a5b7b6e3a6819817f96a6fa603601eb43cda02508c436560d0079"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-040/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "f1236dbfcc674f33d8e499b8613d27ddb2b63ecf3378b4c2aa5f2b5fe7d320b2"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-040/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-040/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-040/result.json",
+      "size_bytes": 416,
+      "sha256": "1eb99dd531260f5c89a4e86ab75f7776ef0b04bd95773a04791cf7acf076c16e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-040/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-040/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "71e4214936a0040688577d8d6e804ef4adb983ea8f5a326718af5c377a971f96"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-040/config.json",
+      "size_bytes": 178,
+      "sha256": "084ac2fe86852d75040ed757847cb933dd56a009b92f82fb7406a0527aa792ed"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-090/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "a769913db190188622030ebba7b4a692e4bd496410d70af4407b6fef1f1b809a"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-090/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-090/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-090/result.json",
+      "size_bytes": 416,
+      "sha256": "0fb20224ff72b4bb9fe29ff28da014256b583c9216537dee4b808da923faba5d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-090/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-090/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "1f1d5398c390e6ee15ae60e60894e19f8d1391922c7f98f45bd14a8647554f42"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-090/config.json",
+      "size_bytes": 178,
+      "sha256": "b6bf61bf449936b8b18d080209c3f19e11bf002c8256e34207b588b3d3988b44"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-065/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "52d55714340770fda5dccfe4b8096af357efd86723067f5a6a493be204dbda31"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-065/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-065/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-065/result.json",
+      "size_bytes": 416,
+      "sha256": "dbc016d4c864fbd33b13989ed4bb9bc0e7b553c972f20b8b20be906eb7432def"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-065/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-065/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "269acf4a305aebfbe4a89a5234e48c20d114dbadbb3f6495b1a5e1e229f252d4"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-065/config.json",
+      "size_bytes": 178,
+      "sha256": "db103d479eabea9afabf64b48f96027a5b07ed4c49e30027cefc0988fa28b549"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-089/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "37fba5961f44f41b9340f14e522b9c38e93b7cc2dff59c4d3c0160dceb50cfc5"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-089/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-089/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-089/result.json",
+      "size_bytes": 434,
+      "sha256": "2b5718527c6518b53487b01f34e858d4d2905c346b949fd006f209d918edd2e4"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-089/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-089/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "466af4456980e8e6a8ea68e42c0d851b9702781bf38f4ceb9ffd56fd68faf728"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-089/config.json",
+      "size_bytes": 188,
+      "sha256": "72485713e81516a4dd0b76eb49c9159cbfbd0f558f52afb248d0c3d5a915e2ee"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-036/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "e00c710f3dba8912ff04119986281f228d27c0f723fce6a252ec4ed64cf2a3f8"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-036/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-036/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-036/result.json",
+      "size_bytes": 434,
+      "sha256": "c423f85962bb025b68610e57c08e4b2b2d2afe6b47a0680d4bb134daaf6c9859"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-036/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-036/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "c6b93f93e8abe7a3dafeb693290f77d9a603bb8a9037f1a6df17b534bf15b203"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-036/config.json",
+      "size_bytes": 188,
+      "sha256": "c4f9d8d34460bf200b3670b99bf19f36c56c9bab112a5efb95765e0915e51190"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-041/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "46de351d8dff618c3799ddd544027a4af01d7674bdb7749a645f4f63850290ad"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-041/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-041/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-041/result.json",
+      "size_bytes": 434,
+      "sha256": "585edfe722747f8c2d8ecfd638b04863b915c27266068ca1fe702b93b5c13f61"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-041/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-041/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "61a9781b17d3157347b5f853082d055f9ce233b57c8c4671711e277febf0f14e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-041/config.json",
+      "size_bytes": 190,
+      "sha256": "48ee4b092617bfe0ab6b1098ea35b5bb038b31fa270f4132a2f1855101479505"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-082/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "1bab491f414bf564a4ea25cdadb6392e169e35e1f769d0b965a0f41f919668cd"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-082/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-082/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-082/result.json",
+      "size_bytes": 416,
+      "sha256": "c9bc5a609371de79881a5314d2f4b3c3436cb8ea9194ecc40fd50edc4c8acd59"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-082/handshake.txt",
+      "size_bytes": 6469,
+      "sha256": "62563c77ff865cae9c9fe837b43cae8d4487dbedcebdb5a490a3b297d92d63fa"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-082/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "3be530ca74d3afb2742954b7607892a3c51bb744133337e27ad9b520e8722ea7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-082/config.json",
+      "size_bytes": 178,
+      "sha256": "bd6d7cc3fa2c17df7a06e1e0738efcd812289f9189eeea44d1aa1b4f803c4255"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-021/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "35b483311edeec3865f63efc4dc999fecb36e45b2e9b4414ce7b7a2048b8ca6e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-021/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-021/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-021/result.json",
+      "size_bytes": 434,
+      "sha256": "84eb6170dc2d7a81065b1509fce724a3735523b9362e4534969989df01a41909"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-021/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-021/traffic.pcap",
+      "size_bytes": 4064,
+      "sha256": "2bc8ea77cad70d618ff46072de42eac46121a98c499aeb0c6707dc4ef5c29032"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-021/config.json",
+      "size_bytes": 188,
+      "sha256": "676c7fe032f2ee508fcbb18a7e249abc56fe145d5d10b8bd220fc68928fc9381"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-060/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "26b3aa5e1bed279b08b6a7135c7c27585b33aa2219926d54c18fce486def7d2c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-060/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-060/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-060/result.json",
+      "size_bytes": 434,
+      "sha256": "7766c2480bcca7d2261a5bb08a1dcf1428e297db10824e8c944aadf7d41adca7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-060/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-060/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "3efae5a11e151908e4dcd266736b7a97c49be30e1b2ff9bf96deaf6a1f0d19b4"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-060/config.json",
+      "size_bytes": 188,
+      "sha256": "4e5e4727e6befc4bc6aec274e8ea9d647445c6b01ab1648a003bd2f396b023e9"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-086/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "81fc3df4502b4de8534374e68933f3dda40e2d8fa827bd841706cf2e7b8e4425"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-086/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-086/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-086/result.json",
+      "size_bytes": 435,
+      "sha256": "e5879065c2dfe7d71124c4c034abef9134da515a03bfe8a3267c358766009174"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-086/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-086/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "dc3b4c3b8e65f9f0f7fb263e9253f46b6df467a492b7ace36f6167e0cb211962"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-086/config.json",
+      "size_bytes": 190,
+      "sha256": "9de1183bed8f4c96ce5f4f03ac2ddbaefa32e8e5d5079925f28270de7e95b28c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-005/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "52bfd2d5c6c7ddc4e73b6c3f4c3e2cd2b270fed517f0abfe6029c08c0c861ec5"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-005/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-005/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-005/result.json",
+      "size_bytes": 416,
+      "sha256": "bb2b7ba33ee027d41627135748c20f3b783301fda92cb4efd3f1923838adcd71"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-005/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-005/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "b70c0b6b5fdd5202a43f1e9167e8efc68666527847e1137f103a5690d412ac08"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-005/config.json",
+      "size_bytes": 178,
+      "sha256": "d27fffbf3aee368c77a5e428fd64002dedcaa3c89e0d40db5d5a5aada778449c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-084/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "32251be6b2aec28af1b8d2b566ab51f6a9efae54a9fde017ca23eb8cc00cd183"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-084/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-084/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-084/result.json",
+      "size_bytes": 434,
+      "sha256": "681d48419301fefb9b806615e87783c200ae45d9fbe7df7469e9bc58d5936111"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-084/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-084/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "a038e30b573017db41e7fc253913a3e25cb4b1d400529287788e13ec87998321"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-084/config.json",
+      "size_bytes": 190,
+      "sha256": "732b1012e053b91062360f607c2b01d81ae82dea918500b5985390bfcee855e1"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-051/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "080d603834b2cf84a4756598e2ce22159c6ce0bdbfe8020af67d4628a19d6536"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-051/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-051/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-051/result.json",
+      "size_bytes": 435,
+      "sha256": "577b8f50be4fd7a33110b415f9a2d703400414e090b98a45e0b3201496d21077"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-051/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-051/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "8345e4d7f3c328c6efbe405a848779f3a838e68e7c9bdbddf307eee10c122574"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-051/config.json",
+      "size_bytes": 188,
+      "sha256": "979cd306b7bde14d401e4abef14add8d922409323ef1373736c98c19d4b3c729"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-057/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "cdee3c9a14f931059ac8c89e611c33cd9921c3c7bc33a3de4d8e6cb9b08f1292"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-057/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-057/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-057/result.json",
+      "size_bytes": 434,
+      "sha256": "1b40cf8b21cb8475d791c72c49e54046973dee2cc2528b7f7f76de7fc9ed46cf"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-057/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-057/traffic.pcap",
+      "size_bytes": 4064,
+      "sha256": "b335c7ef818877b03753f1aef732d9db62b41d37c5023b577c8c317f9750e8ec"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-057/config.json",
+      "size_bytes": 188,
+      "sha256": "68997d27a70e7a9041104964910f28ffaacb31cc8ac7ea96f1dc0205672ef2c5"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-003/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "a560cc3e28e100fa7cf853469f62b73f908eaa60a018fc719882bc85af5fdf2f"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-003/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-003/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-003/result.json",
+      "size_bytes": 434,
+      "sha256": "7c42534fb7f9c51791c4ca2793da86ba12f47d68b9bcf07eecbff7a80050e769"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-003/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-003/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "c2ec82b5e21bd6fe85ffa930122ce585db029e24cb31122fa08694fd717c56aa"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-003/config.json",
+      "size_bytes": 190,
+      "sha256": "e4d8c7ab13206ba695f4ea75689c0c962b77d630fac7ad9004a0c32922c09e90"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-045/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "0d08db20eda5d75b8fb27b9551125528ecf091e6e04a488fb093029022916d5a"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-045/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-045/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-045/result.json",
+      "size_bytes": 434,
+      "sha256": "5556c8429fbb7856211d835ba4acff54a04c609c88fbdd3e9f3d423858d83565"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-045/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-045/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "3082593203ec903e3fa82426800b8d16c5893ba29454790d8198b9ab67d34ddc"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-045/config.json",
+      "size_bytes": 190,
+      "sha256": "2e67ee9712572d909d2eba6fcf0a4170c57d52dc87bf09d4d41069917a73b8e3"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-026/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "4a2a03a13c8e847dd384401bf2aed11138d11a09fedeb6f0b5662a0c35b0cde8"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-026/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-026/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-026/result.json",
+      "size_bytes": 434,
+      "sha256": "8a222269c5e7a511fbdd4183f130bacc532403dbb9394e299eb5708b51a663ca"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-026/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-026/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "d74825c880946894cc92c9b643b59267290398e0304714e98139a1a44461e42d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-026/config.json",
+      "size_bytes": 190,
+      "sha256": "9afdf45c1ceff02acb86de96fe13784831b029efc2984e07e1af98a37715e504"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-013/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "3e3a4ac7c01727ded4368485bb979f5c9693c2bf163c931cc052a614fb9e798b"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-013/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-013/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-013/result.json",
+      "size_bytes": 416,
+      "sha256": "7e66a766a9b6b5c82b327afa96006f1620a1d2d20f13f2d156b1182b8b717596"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-013/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-013/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "17904c0204c6b34dabe190a32196be0cc258ff85520dad508ad76affa43b0d48"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-013/config.json",
+      "size_bytes": 178,
+      "sha256": "d3be98aef79ee0d54e31adbc50088bc5707519da4cef0e0028db58bfdc498c82"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-009/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "5b69005d580f8f5794c13ecd959878da72c380d006a7208a552b86539f2aee4a"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-009/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-009/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-009/result.json",
+      "size_bytes": 434,
+      "sha256": "1a2206a9d9f11dd9327fe01254795c04ffb9bcb8c8de16642eb0fcb522299356"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-009/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-009/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "d2701a19e0c78105fff2a59140acad62b8ddf5b400bd516c74ac43ce3dffac86"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-009/config.json",
+      "size_bytes": 188,
+      "sha256": "131496c38202cac66e054af0e0dccc4880b53dcd1871a7512664f16197003eac"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-050/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "5b678d34d625b6ce475149d4e0df2440e9cc804a5ee3f80ff1852df1f2c4ed4a"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-050/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-050/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-050/result.json",
+      "size_bytes": 434,
+      "sha256": "3088834d5892e78fd12af869ba5ca2e6559e9680954dbc2e5012c2539213677e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-050/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-050/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "d3ac3f604a68843493d9720eaae5cede6d572f16912aaa49358a66635f564208"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-050/config.json",
+      "size_bytes": 190,
+      "sha256": "5fb1c0097ddc183e80102c2405135dc41aac0a3e2e4d19f110a6d75b94688236"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-046/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "9f747515795f1d7a8498221ce6c4fa68c3a2b69da9f0aef1224fca605c6c8dac"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-046/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-046/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-046/result.json",
+      "size_bytes": 434,
+      "sha256": "05b422df0c2d90cc46256acb7a06d5921db2dcde7edc079b9e85d7f4a81ffd10"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-046/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-046/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "ef28c1578b18702731f047247e24c93cce69860f4c784c252ecde3728fca45dc"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-046/config.json",
+      "size_bytes": 188,
+      "sha256": "fad123de4324a420f7c57aa08c472153b1585e08eef925f63d4d5a9f1bcf0c92"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-087/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "de741ad830267f847e1c2262cf7f1e60fa0dbbbacb1dfc62cfb5ec44293fb876"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-087/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-087/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-087/result.json",
+      "size_bytes": 434,
+      "sha256": "9a422e6a0360df6316a100aa4807de64b451beea9d473ae42a72ea4aee60e410"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-087/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-087/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "8d3645af330e0d98b482136bfcfb031d8ddc06a260271696a7eb3690d2b19e77"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-087/config.json",
+      "size_bytes": 188,
+      "sha256": "e8dd23c5d0d9dca3b445d77046bbd1a10140ddd30d371fb5d647a936fa9680b5"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-077/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "372d93faf1ca0978f19e2be91a7b15cbdf937d3066a200e24a957060727c67ca"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-077/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-077/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-077/result.json",
+      "size_bytes": 416,
+      "sha256": "10e171443588de9bfe05d49ef1134bb156d2114f1e040ba8c6ba26b7cb6d6b08"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-077/handshake.txt",
+      "size_bytes": 4806,
+      "sha256": "37335b127c624a7666ddfc50659bb997d8bc3fec0a2607f59344624c7c92581a"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-077/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "e83274d82399b250c09263817ffea60b5d46d71e55b4676e4cf0a6dfc6be4322"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-077/config.json",
+      "size_bytes": 178,
+      "sha256": "55cf845c66ead58ddf8132b79f309395dc09b5ec960fe45f9659b866bddb5a0c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-004/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "29f87389fb24919e2c20665c6f842e705729b838c6509002d0ac2527fadf4a5a"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-004/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-004/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-004/result.json",
+      "size_bytes": 434,
+      "sha256": "198c2a7b40b335f1fd3bb85e7cfb1188a3cdd47a8e874042a016b12189381bfa"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-004/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-004/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "f099682eb727cb23001a80644ce1c04c386f1e7fff7f10a0bf2e3f5066e965e6"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-004/config.json",
+      "size_bytes": 190,
+      "sha256": "519d28eca3dec1c9ed469bb120697afa705229ca8d9a03bbea528dba41f7bb66"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-032/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "30bce58a408742d74308211fe62d49ffa21f340b4c576da56c8d4394e66aad94"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-032/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-032/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-032/result.json",
+      "size_bytes": 416,
+      "sha256": "695916b6cbbf4c883289a49ce13b14a149d916b62e0c7bec89e36853f75176cc"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-032/handshake.txt",
+      "size_bytes": 6469,
+      "sha256": "668790533075257f4235cb654ef18e1cdb6da323ca2c75eb15bb34d757387cfe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-032/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "41a741e4d5b48dd24725558be92adadd8507c002e92980761700866ca718737d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-032/config.json",
+      "size_bytes": 178,
+      "sha256": "3242bfe43b8d4b32c13c192f44d834042094984b16bc877447650bcf7339dcda"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-069/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "c1b8d044332eb61767de5fb20f359591f2955c59c5691ad3c97e6aa5370c785c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-069/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-069/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-069/result.json",
+      "size_bytes": 434,
+      "sha256": "c3680be345951f1b7ad2644a573e8bd73b4fa1d756744e780b3c5a3c712337ae"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-069/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-069/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "bc5ec1978774519e7d2ac60889c40143ed55e1739667675be22e8ef5c4a95490"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-069/config.json",
+      "size_bytes": 190,
+      "sha256": "af433b7a5f56573b465afe98baae0a2d34a72d522c3ddaa3e34a0d7eedce8090"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-010/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "712deb59a3853288b7d4a05a9156f1b14018194e6e055062e43b6bf9d5b07a84"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-010/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-010/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-010/result.json",
+      "size_bytes": 416,
+      "sha256": "73b2935050dfbe11616ef15c4647888f7d8118e076ca29b7b208f41c2d74f230"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-010/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-010/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "f7cbbbbb317b013814fa372b022323d15eca87db25baa6b0432c33ffe15c394a"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-010/config.json",
+      "size_bytes": 178,
+      "sha256": "701510e7b36c6387d06bf641e1a0cb0d399be274a3070e01fd011a2a6f04d613"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-048/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "41f0b70ff393e885725232484490353545805b89442881421ec7155c071100e4"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-048/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-048/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-048/result.json",
+      "size_bytes": 416,
+      "sha256": "a7987fcbea026932e69494e3ca328d997e697ae3ccd2d6fc47dd2346b5936a31"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-048/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-048/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "de2460cf429ec2f6a91bdddde41a7d76f0c410d3e1755aee5f5b90c1478a38e8"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-048/config.json",
+      "size_bytes": 178,
+      "sha256": "b8412a10721ae0aee628733698837cfd8c58e4f79cc9a2f17f07b5496801265c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-034/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "7a50c6fda9165011f99761d51143bf21975cddb64a7490b737dc0499253ca26c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-034/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-034/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-034/result.json",
+      "size_bytes": 434,
+      "sha256": "f74382fd2a208caf8403580d8479f72bb176548ba2ef2903974b2a56f4d9df94"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-034/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-034/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "43b136f4b31c18975851c788e023d898a8942b007b64b0351cb385b60aa71a6d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-034/config.json",
+      "size_bytes": 190,
+      "sha256": "154f9ea760e6dc20b216c6b9f0d70529cd0e58b969241c4addccac1ebd6599bd"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-047/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "621c432c9940da31702e85f9c5b3eb1a9404efa16d34d1882ea65809ed7b7934"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-047/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-047/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-047/result.json",
+      "size_bytes": 434,
+      "sha256": "c0848f52f7523c87574332cccaffce568cba0911d079afa21053ba50d1e3cfee"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-047/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-047/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "280dd72ebcf75df17f07726990215a5e6afc003a3687b98df763b00173fda049"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-047/config.json",
+      "size_bytes": 190,
+      "sha256": "c3f3206e8100232c7d02bfc667b651575a69f13b20bc10f96c597ce84ce49c7b"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-020/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "5004cd484a78ac5b5f1e95dd364462537f63926414509c24450d0c85395b6008"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-020/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-020/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-020/result.json",
+      "size_bytes": 434,
+      "sha256": "5987d67e93b2495045b7730f21a18dd627fe1fd5dac34e1391871d56933a7060"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-020/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-020/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "a15c42bb1fbadf6da89dc73cc695eaba72549fa3eddfd9dd5cf2895da59e22fa"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-020/config.json",
+      "size_bytes": 190,
+      "sha256": "49a51569a766dd61d5c5e477488827e51c5048b4e6876f23883c2fdb492ad8d5"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-016/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "122dd876ff096049e48c1d5c73d59d4400dc5801534f387b2034b1028ba0c0b4"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-016/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-016/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-016/result.json",
+      "size_bytes": 434,
+      "sha256": "0e2124245f13dc031b26a09a956e3e3a148995116983eebcc4bb0038828ba844"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-016/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-016/traffic.pcap",
+      "size_bytes": 4064,
+      "sha256": "5981861ba4acefaae00ada19d620feb04d5d9de55f163d2251960370803e5d41"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-016/config.json",
+      "size_bytes": 188,
+      "sha256": "19ee7b03eeeb7506a185b1d740e0bb1c72d5f1e1dea167b289fc0239453be631"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-008/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "232f4ee0b55452710918d06d4a89c57281350d44111e553ea5770f436c3976f8"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-008/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-008/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-008/result.json",
+      "size_bytes": 434,
+      "sha256": "24d63d5ebdfeb5d111df626df4075cbc5caabe4bfb1eaf6f63ae271af292c567"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-008/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-008/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "c7c74ee18546a3e65d7f81841f67111339af2c0c81d2d25e037b458718a2a7c0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-008/config.json",
+      "size_bytes": 190,
+      "sha256": "fc7f58c5c3a521a4109ed9929aec9d4d3c085fc5387d2e367c60de1138b82915"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-078/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "5d8011f557de4811b2fd7f473675e8c6e5e151a79f31d545ed46149bc15192a4"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-078/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-078/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-078/result.json",
+      "size_bytes": 434,
+      "sha256": "0300fbc71c02698d2a1bf4f0eb1b8a0c93bb822587b46ae53afb8c70e60ce235"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-078/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-078/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "bee5e0e9d5e229080141499b08f6ce7347861798405c417b39a6ecb15095ecac"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-078/config.json",
+      "size_bytes": 190,
+      "sha256": "adc8b87b0d77238e2e78b22d8be500f8874691b69010f6740df45646e727bac5"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-015/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "946de0e05d53db88ffb3f3a8a73fb5c9d2bf4e15d1b48eeafd12465083555f56"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-015/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-015/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-015/result.json",
+      "size_bytes": 434,
+      "sha256": "06d5860c072c60242b87c97f8611757815767f9b18f9c78dbf5197718d99abf2"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-015/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-015/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "3c61eb4377520c986e170f26d8055d136bcc1ff4f126a8a9610806d1ef5ed98c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-015/config.json",
+      "size_bytes": 190,
+      "sha256": "b1e7ef99dab047f3d3edb6a797e0d277c9be1276b4ca145c8e22afebd4d31643"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-056/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "f5920c5be02bb3806c905492055c848dc876717e34baec162b9f45b0f1625ca6"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-056/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-056/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-056/result.json",
+      "size_bytes": 416,
+      "sha256": "81fe8690404e4572c3894a122149abb9419482a9d0a85539f5b908b306b98d6f"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-056/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-056/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "f95c9667bdf9b9aace605dae0fcc9d138541227fcd7a4a9a30e48dddb2f769ae"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-056/config.json",
+      "size_bytes": 178,
+      "sha256": "bd5e5534340e4fc38d98dde8b24cb65117e8182f48c92197f5d3d803c8626fcb"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-055/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "10e13e9731af1792f5fcf17000df04896b246286ad6807fcb4ed07c1849ce8e1"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-055/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-055/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-055/result.json",
+      "size_bytes": 435,
+      "sha256": "2e13a43509a5f37bd2fdee069d35162311f712209f3867357c48e5d166d00fd3"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-055/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-055/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "6e6e284786aeb32b07775db6812ab65d4ad6fe8df09e38053d68ed34878c82c9"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-055/config.json",
+      "size_bytes": 190,
+      "sha256": "f5e597392d069534509e57fcd97624daaea1967fa10fad134917a8bb0cf207fe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-085/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "6e51613af1a9cdb81947d8bf95b0677dbb5a4933b843b35e6d47e54b831a668b"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-085/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-085/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-085/result.json",
+      "size_bytes": 416,
+      "sha256": "eeae0047e9a197e59cb861b1853ad279399756cbe310ec779a6334e319fb6e13"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-085/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-085/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "b609d1de04b15dafb919f0479da0545f5361f92a31fde5fec2d60ebd8aec5dc6"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-085/config.json",
+      "size_bytes": 178,
+      "sha256": "e89fb75872ed33a17a3cfe3cb8de288a36dcd190a6cbcf4d101ffc77e66e9fb3"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-052/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "4679ef4683161463306bd3e49127f87b18702e7e1b48fea34e828f8ce75807bc"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-052/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-052/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-052/result.json",
+      "size_bytes": 434,
+      "sha256": "1058627222c8a97d6e7200a1401d63ad0fe79813228d64d657b7fc6aae236490"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-052/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-052/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "e18b8ff78de00eea9e4682847d3a4db6d155029873d4f38752dbaa92e49d29bc"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-052/config.json",
+      "size_bytes": 190,
+      "sha256": "fc7bbb92a34d26aa8ede0db97a749dc1088a77622e2682228715840d8248c46b"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-042/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "9f4c8c9e8fe0ef489979cd8d45181e696741c8a4fc1b60b91e5b7b9c9d900d13"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-042/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-042/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-042/result.json",
+      "size_bytes": 434,
+      "sha256": "bc2a8315de84802325d6ea1cae4f2564d2ca3480ad94cefde007a0c036566126"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-042/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-042/traffic.pcap",
+      "size_bytes": 4064,
+      "sha256": "c79abc35fa4f6ca942b90baa17a3cfec6ce8d166343904f6b68c29549742f3d0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-042/config.json",
+      "size_bytes": 188,
+      "sha256": "ec12e5bdf8606cf0c716339fdf3484e1cde7d1b75ab4cd110e0943cb0003e12f"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-080/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "cd6ae276ab3fa80d75b510ed64dec4a743f10f8238b21875da107568db7aaf79"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-080/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-080/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-080/result.json",
+      "size_bytes": 434,
+      "sha256": "3f793b1a7c87b9d8d96eedab01bfbf0ccde7b98f789facf3d24817ee6b25526c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-080/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-080/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "4e51eb1b8d3670ad5181711da7dc8a549276911f35a56f60e91a8f23b23f2ffa"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-080/config.json",
+      "size_bytes": 188,
+      "sha256": "6efb0058ef01d700d6058843cdba63c53dda61d545e9259b321e0822aed65a28"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-070/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "26fb1260fca5b6bc320a40582ab754a2a5b2e5c00be4e391afa5170801feea95"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-070/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-070/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-070/result.json",
+      "size_bytes": 434,
+      "sha256": "3caed26cdf1a6beda58d63972cea44f756d5c1edd32481c59c03622ac772357e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-070/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-070/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "3f3c339859296169861eeb4dce398199fa26f581ea2e5d2724f66be2f026342d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-070/config.json",
+      "size_bytes": 190,
+      "sha256": "7caab9e6e89c783f1874d6a5a4e474896961b507c21510b24d2b10866a7bfcf6"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-043/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "de5232db7abfabacdf900a2af90f39717c11986823540636da1ec905c57fe2f3"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-043/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-043/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-043/result.json",
+      "size_bytes": 434,
+      "sha256": "5dd34605c7ea699f856d42850f2027be86e8e1d7dd8db8d551920525d4dc29d3"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-043/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-043/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "2f4ed4331cd4d5909b3f0b5ad43b90759092fa99a21be34c35a391b7199d7ebd"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-043/config.json",
+      "size_bytes": 188,
+      "sha256": "1ecd6681a48817aaa13dc90dfc470f90dd4985ab8f70a69676014fc141cdb165"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-044/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "e780cfdf171c0c28ad7761ad84852def66545b3541304ee44b8d7d6a6356f387"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-044/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-044/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-044/result.json",
+      "size_bytes": 416,
+      "sha256": "7f97f70753e1e8e9c47147fc7ec10530a54e3a552d9098adf7fd2fd386ec9dfe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-044/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-044/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "f7c93ea192fef8032b1171ed14d7aa9ca02588dfb03cbe8bf9db77a17c037f6c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-044/config.json",
+      "size_bytes": 178,
+      "sha256": "bd998267523524cf085713df5100f94ff1cfc0ecae210e397b8b067f28c6bf3a"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-058/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "b747647eee3b3acd1b0f4b1e4d0344bcf4785e16ec4174fdd48601fd5459277e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-058/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-058/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-058/result.json",
+      "size_bytes": 434,
+      "sha256": "777ba8c7c5ef559d3019fc0fc32307786fc696bb488ff010f35c7a5771288ea2"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-058/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-058/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "198481d6833955bff484575212c38e5236049857ed44c66189a3f5e947e7e9b2"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-058/config.json",
+      "size_bytes": 190,
+      "sha256": "66fccf97dd4d6cf119d806d8c6f80e922fc4095e2f1e2b226c280f2d297ba658"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-011/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "4867f6a9b4a226e5dc857b327e0f10839b100567414be37cc80e050086e0785f"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-011/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-011/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-011/result.json",
+      "size_bytes": 434,
+      "sha256": "728ceb0804966c65949a6090f02005bd66cbcdb73b0883ca8bd8ceecdc6b960f"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-011/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-011/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "eee6c433f2e9d32dbe32041cb7aae59a4cca2b4ff085750f5f2be82fe27f31ff"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-011/config.json",
+      "size_bytes": 190,
+      "sha256": "4523ac4b79e7c503ea9e0a09c62e40c31c7f06b755d708040609b1aa51840bac"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-062/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "feb49842ebd2a3a446a474ac4478658957d10087afc7bc366312696ecc9242b3"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-062/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-062/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-062/result.json",
+      "size_bytes": 434,
+      "sha256": "2a872af81e03ea60e273397b7500453eec365b74c5e33adeda8be2451c004767"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-062/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-062/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "2c40da14213857996610bbe5c86b34be27636eae289f30955ef71baf03b33d82"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-062/config.json",
+      "size_bytes": 190,
+      "sha256": "ca689fcb82aa3f1edbecbdebcde14385a98050cb66d083e434d0eb3bb3394163"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-061/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "df7f0e6693f3c5d2ea59c0c85f80debfa6b97f65da113e29295ea68f1c9aae19"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-061/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-061/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-061/result.json",
+      "size_bytes": 434,
+      "sha256": "0dd98988e60850c3db3ce76968d1d3d4f7dbfae1520064bbabf29f8058abc159"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-061/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-061/traffic.pcap",
+      "size_bytes": 4064,
+      "sha256": "95d3c834ea1e43d71a697c8214d92398eaca2f4b95b6441618210a0b8dafbaca"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-061/config.json",
+      "size_bytes": 188,
+      "sha256": "d9df0623259dffe35de8b6053752c304fec26e309f18000c669de273319954c4"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-017/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "6f9c645a8d9bdbfdf4eb65b4ed9eb44649b869e12420f76891ef6a40ad051425"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-017/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-017/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-017/result.json",
+      "size_bytes": 416,
+      "sha256": "078759f9317d42d4c938289e48cd24f37cd16ac117df72b56a421017373fcf56"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-017/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-017/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "473d3bf64942c714254da74192174273e025f7937429ec4d49cb1082277c67ff"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-017/config.json",
+      "size_bytes": 178,
+      "sha256": "4cf69c71b0e262bdd2ca1479d6cc1d9b10bca0f6df59eb1034d148ced239cba4"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-024/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "7859cfbb7b07a3a9d4c12a47076d0b0f98efede452ae4d50f0fc3a6db4967493"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-024/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-024/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-024/result.json",
+      "size_bytes": 434,
+      "sha256": "056cfaca1b38489769cf269b470345e27583cd984c081b788e024c15f1c4bf11"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-024/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-024/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "7dd0d8843d657bd61ffd125f0d19400293f353bc4d8d9cddcee3cd6f8adabf01"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-024/config.json",
+      "size_bytes": 188,
+      "sha256": "9683ddb3b9b9b8436a1dee1640ee9b8ec7d58c9a651078f02895514f81c1a8ea"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-059/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "7365f743e64552d34e9ee56c10166bba8ca78f3f10c7e09aea9f934ab4d19c2d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-059/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-059/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-059/result.json",
+      "size_bytes": 416,
+      "sha256": "6f20ac39cffd174a43d96bd1b853273e14e3d1bad20f52f9c8e8a8f7b88d889c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-059/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-059/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "b9ec8434afe0fd2caa42d2b4c853fb90120b434887a754687d85a5f60e96edbb"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-059/config.json",
+      "size_bytes": 178,
+      "sha256": "dd9fd5c280331070e1a713c740103126e24d48f037b720416f3912ab79b5c2cb"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-037/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "61d7559ebd39a5f5fb3e29c3114a1a8b6b6accfea1c466d611b219b2223d124e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-037/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-037/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-037/result.json",
+      "size_bytes": 434,
+      "sha256": "3621061f4bf60d2b2ce01f1a0e69df0e9f4afd26e688bd955c4fb85133c3d3c1"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-037/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-037/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "8d82cb324f2ef17776ff5d90216537a077c748de203efd77b5f55d682af572ce"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-037/config.json",
+      "size_bytes": 188,
+      "sha256": "315732326e1dbf9b778d7458283ede642f153d3eed60a3aaf375719cb53ad29d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-074/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "f729f5dabd1d3510ee69b208575812437ba19fccfc03d59f3086552ccea2e8a1"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-074/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-074/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-074/result.json",
+      "size_bytes": 416,
+      "sha256": "80c353e3c869326b1b7efcbdf8182eb1d6e33fa6cd318bf1ee9bdf273baa0d81"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-074/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-074/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "0631eb7f248301baa966ca12ea4227f0b631c7e4809caa5441d1ba34e7b3586e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-074/config.json",
+      "size_bytes": 178,
+      "sha256": "d9af79c5de2df6b94853ee22891a54ac6537cdc1038e5bef1f1e1bd8f8192c81"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-033/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "26b63c314ec8784534c0a4cb4551addff2b9b555b1e61146090ea544e452964e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-033/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-033/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-033/result.json",
+      "size_bytes": 434,
+      "sha256": "1c7fa89bcb3914c8d00f8ccab5ba424dd857e9a8fbb134d36b51a221ea02fe17"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-033/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-033/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "21109221a82e5dd04b574f6fb71200f6f11b08273cec18d5473e7d2cde725e51"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-033/config.json",
+      "size_bytes": 190,
+      "sha256": "5c29461e021220ef1ec1ffcc3484125a804d279f1cb9779dfec14dbcaedbc980"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-088/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "ab83cc40a5fec4e8918a5f35114799f2433d4edba768d0d3dcd1854f48889373"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-088/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-088/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-088/result.json",
+      "size_bytes": 434,
+      "sha256": "7326073620f52caacddc8d75166fb4182c9dfbe3bdf0e6411be9c301f4666b29"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-088/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-088/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "fe945aabd1d155641d7efe1510d11f609bb52789c6b46647655167db57a7fb55"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-088/config.json",
+      "size_bytes": 190,
+      "sha256": "1eef3c0ac463c147c759e538b3148e2d8220b8fcb2e19cf13e34b541a86878b0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-025/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "478ba8e0ed82aa47a76e42bf0018f245bb39cd156206ddf4394116f68d0e6e5f"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-025/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-025/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-025/result.json",
+      "size_bytes": 416,
+      "sha256": "bebc96c2d521ecf010793d735355b72b9182c90fbd1993ff436d807e920e7baf"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-025/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-025/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "19c89e61c27ce9fc8b89bbfd317906d06e005694ff6dd6d3ba70ca760c419d90"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-025/config.json",
+      "size_bytes": 178,
+      "sha256": "49fbc8ba00f6a84507b1c3d6df6e4c2c58f58bf5188a87c6b9555c36a9671c36"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-001/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "108b134f230952e9bd3316ae5f448a50e9ddf2a8f49f66834170d54886f95efa"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-001/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-001/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-001/result.json",
+      "size_bytes": 416,
+      "sha256": "c47e9501905a0a890d0a5064d00da85b902c9b610987933c2651e86d4a858e50"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-001/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-001/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "e2726624373911c6da2cc1c217d89ea14fcd59e2aa79165494344b89f7fb60d7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-001/config.json",
+      "size_bytes": 178,
+      "sha256": "775331fa491e6c705bf4223b5f25d24aa699b106f10871f4442875d24efbe70c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-053/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "d029039c2fd796dcb1d839e7b4379ef32a6da7d3c8d0f20474f31289fbfe27e0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-053/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-053/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-053/result.json",
+      "size_bytes": 434,
+      "sha256": "7513e2c7d1e6bed80fd1ad97cc556eafaf6b916a8b97f97136e7f70a88e385c6"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-053/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-053/traffic.pcap",
+      "size_bytes": 4064,
+      "sha256": "ef43da09eaa56d41e9be78cc74c5bf9d1893409b7d31a36e2bac3dfcee4a6bc2"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-053/config.json",
+      "size_bytes": 188,
+      "sha256": "c1213eb5be2e955cb440c9f31222075df19a112b0968792abd94e28134e42bd1"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-007/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "e2e5be511e57da9266d6e4d3a7b76198a282556fe2fb6498c5e301857e498563"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-007/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-007/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-007/result.json",
+      "size_bytes": 416,
+      "sha256": "fa469a13067e396896ba55e2389f4cdbc281c8991ba4032bbe61b6017d757ca9"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-007/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-007/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "1a7b7901662d874d50bbd4502f97f9ba529fb6d9b8344d98f045ce0b1b404465"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-007/config.json",
+      "size_bytes": 178,
+      "sha256": "cbd936a630e0cc8c3e7ffb3f00f669a1322a0c30135a02b9b623b12080ec0c85"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-067/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "2c0c2f9d20b491e841f051f3c712082503a19a3d93ca71177997a8bb71504de3"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-067/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-067/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-067/result.json",
+      "size_bytes": 416,
+      "sha256": "f246a258e254187b0e6858c721c0ad622c0e5314543380e3a6604985f207d4b5"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-067/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-067/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "8275770c16463903c3b38b660c0d78718fce0e6e3d5ad2f6c0e23ef849d8d9d7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-067/config.json",
+      "size_bytes": 178,
+      "sha256": "e72df65c637bc95607791aeefc9c8ed83982baf85ad670b7859dd4d6779a31f6"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-049/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "1c5a25631445a5b6face4def64749e6559659aaa8e56f0843810e3cb05ca4ee8"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-049/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-049/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-049/result.json",
+      "size_bytes": 416,
+      "sha256": "fd09875e64e2897faf882b087d834409a006971a58462062df9ecb5ac324afa3"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-049/handshake.txt",
+      "size_bytes": 6469,
+      "sha256": "dbdfd31af389d6889c31ac07d827abe7625c1f24a6ecf7871d5137b980b28917"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-049/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "dbf5f05d9117ae357986f34c4d2d216255f21862de97c25855e33660d30e8d9f"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-049/config.json",
+      "size_bytes": 178,
+      "sha256": "28850cd0b3853ae874e5d9f8331975d4311f63b18dde3c59c5e641b0df11ce7f"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-075/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "5c335b068bba76377327c83ff0b035c23e7ded9c320512f8a31ba8d381923029"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-075/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-075/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-075/result.json",
+      "size_bytes": 434,
+      "sha256": "82de69ce7b675024418a7d29dac92487f1032d03b8feac49a1b68bfae640ec21"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-075/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-075/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "5c1936f5ecb0922cb1eb53bf8c28dc30e7da652d5aa8e2aa8a83411042e87c2c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-075/config.json",
+      "size_bytes": 190,
+      "sha256": "0ded5f988b1caf32eb5f37954c5eb006e194670ff5f71342c3d0365553e8f604"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-038/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "42a925b8b016f8a5c099e9b8df687ac6d28d6174b4d75ca52efe2b7ad26ddf3d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-038/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-038/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-038/result.json",
+      "size_bytes": 416,
+      "sha256": "a9932d3c9e4bd660fb91107436d0f769500a81360a6bd9fa13c2f9b2e46317ba"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-038/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-038/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "5dbc170907e6f9979ad2f2f18dd93902aec74586a8848529d2b133662d6b6aa2"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-038/config.json",
+      "size_bytes": 178,
+      "sha256": "2fa565cda8a0bf97436d405154dac15f268d536a061e4e9e13079f84612e4fca"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-035/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "32ce34fe4df1146bb47ae2cfe56789a5244b54748195cd73708597de0cbcd78d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-035/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-035/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-035/result.json",
+      "size_bytes": 416,
+      "sha256": "d059930ccae83c01a45bd07caa3a0cc9ca0ee052ff3ac8f43edded4367079ff4"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-035/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-035/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "07bcc8ab427f6599b277c2d6c94d77b9269de6f6376719f97acde800562db217"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-035/config.json",
+      "size_bytes": 178,
+      "sha256": "e1241b553c8d0734d227022a66d9b91ad708287ca88eb7110b398ac811fac59e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-076/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "590d165e137032328e611d0fc686e1cedf9dab7dbecc9eaa1179761417cda263"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-076/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-076/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-076/result.json",
+      "size_bytes": 434,
+      "sha256": "62d3e17f88505b4e73fbb09baa6b63e209512cf8909dc24adae7361824aef33a"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-076/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-076/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "1c4361988b8a59ec195650c660591b82b1bdcaf0b8a071ea6533b362814af47a"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-076/config.json",
+      "size_bytes": 188,
+      "sha256": "261bcbcf4b65ef8d49e2daa5e466f308f0d438be873d1d108af5845d71c64f53"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-079/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "7064e37d613202e641f49f58115bf5fa14958f47bff0a244c6dec93d514ddb9a"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-079/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-079/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-079/result.json",
+      "size_bytes": 416,
+      "sha256": "1c02383351a11a8e79cacf9b1136c770e0c48245a72880c762be8bb15b8bbd6c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-079/handshake.txt",
+      "size_bytes": 6469,
+      "sha256": "8a45b1cfecf75130fc77cd944cddca4a5ea054fc8bfce39a138dabb8f24333da"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-079/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "1150e08245a35785808047623f9bdb40be718c5abe2e2e6921ab28ed7b1df1d3"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-079/config.json",
+      "size_bytes": 178,
+      "sha256": "f7b7c2b1dbe4a6ece506d0589877550aeed8b1d811fbfaa157d44af9f03674b6"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-073/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "db3580afcf70efc79f99d3751754cd4279dd995b30ca59cdff8798ed5b9e54f1"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-073/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-073/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-073/result.json",
+      "size_bytes": 434,
+      "sha256": "b9ee1873dd8c6cfca96d017ea781ef6ae11dc231b3b9e68a0883ea6ac312db7e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-073/handshake.txt",
+      "size_bytes": 6466,
+      "sha256": "a640b07bfd618fef00f5660a9867f837ca1558cd78c0560fa90543d1cb0877d4"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-073/traffic.pcap",
+      "size_bytes": 4064,
+      "sha256": "52cf0d3688e938ff4666f7c1863d94e3559a37a14780cfc97c11d610a6ac7649"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-073/config.json",
+      "size_bytes": 188,
+      "sha256": "d6f326e22818c2a36b241b6eb8c3adc1f0e6ea7961a9306e7a1262476617ed96"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-066/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "4b23f2c36a19122f43212658e7558487964b8578565546859b5160c1e143f8dc"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-066/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-066/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-066/result.json",
+      "size_bytes": 434,
+      "sha256": "7313ab959f8a6ce00c6fd86647ed3ebf15c748e7468200767ffe665c02c1dcec"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-066/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-066/traffic.pcap",
+      "size_bytes": 4064,
+      "sha256": "bcf92c86d0eab302770e7baec8cb73ace7fe88aedd1ad6a2372ca43d096e6d87"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-066/config.json",
+      "size_bytes": 188,
+      "sha256": "81b14a8de6ed170f68c9e37a40021856a618e035ba8ecda7b5fb1828d6a9a50a"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-HYBRID-001/phase13_runner.log",
+      "size_bytes": 952,
+      "sha256": "602174c897db4122b266b273f715af3ff6f69a97fb4012caed9652bb71c1b37b"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-HYBRID-001/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-HYBRID-001/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-HYBRID-001/result.json",
+      "size_bytes": 441,
+      "sha256": "78b5fcf86b88d3ab1ac4c11ebcbd128497fb9ecb981fba997199100d49121c1b"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-HYBRID-001/handshake.txt",
+      "size_bytes": 6475,
+      "sha256": "ad5e0b68d34a0d765594b6492753d2e15506abb20395a665f9cd40806dbc7e67"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-HYBRID-001/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "73b2fac8b3a1f5315fb3b842dc91e4d8af04acba453b59bb879a0b29a79a631e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-HYBRID-001/config.json",
+      "size_bytes": 197,
+      "sha256": "0819df291b511f1d406befe3c0684b288cd57ff69ff57caf2b89ed41ec3afe6f"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-083/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "b3dc4e0e26e01541c0641baa81dd82600b4fdb6de2a114e89ec66d6e6fcdddd4"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-083/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-083/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-083/result.json",
+      "size_bytes": 434,
+      "sha256": "47062afc6f8c6fbbe869fb8e334e454a13267eabbbc1b17747efdba519a8e1b9"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-083/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-083/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "708231c1d17aefebee97aaaeec29f39c667d55aec6ee690bb5bd02ce12a79f5a"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-083/config.json",
+      "size_bytes": 188,
+      "sha256": "ef1a71ada00b1a28e3493758de02a6e53a5f0a6e5d256cafc8be9953c2765817"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-028/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "40b957b9a92bb091b08ca28a5a23e75995a6bd09389828c928700ec9c2b39fa0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-028/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-028/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-028/result.json",
+      "size_bytes": 416,
+      "sha256": "46659faadfdd0a61edc488d8a41dadb1f04b4de9ab32cb04a6d7087f8ae1ecec"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-028/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-028/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "20192958f140c560ab14000345e7212c68a0dbec5d1725cffc6322fef9650d84"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-028/config.json",
+      "size_bytes": 178,
+      "sha256": "882ccb422707fc01c9302c1ce308094cdd294e3f89ec8ff54aeb72f30b9997ce"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-012/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "0a9669a19bf6595c6ddabed3a1c3da5049b6abfbb3d0929a897655c0816da99d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-012/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-012/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-012/result.json",
+      "size_bytes": 434,
+      "sha256": "78ef638e01db511b8d7d6c0171242343e6534a0757728bdc17328aab7821e130"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-012/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-012/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "b6c5de8f3db338a8997ca14a9373517417f2a59029a3aa907a121e09b1279c82"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-012/config.json",
+      "size_bytes": 188,
+      "sha256": "bd980962c583fab0206b42461f280ef227e7371bb36098e40c724b829bd82dcb"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-063/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "a5183b781d1e1b1b6cbb61654c72efcc9c4fcbbbfef7910d250962c78fa3b296"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-063/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-063/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-063/result.json",
+      "size_bytes": 416,
+      "sha256": "e626c0c74d3690e0d736ad3e305f70eb7ee742e509d7efa9f3c912ff48011f9c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-063/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-063/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "bd0c310fd58b171f1396a524e7e93685dff1fb2dd4536bece72d92b0ad650298"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-063/config.json",
+      "size_bytes": 178,
+      "sha256": "a2fcb0e28c786fa34bf3554ce82d7aa800a2d999ce7085b3af834f4f188844dd"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-029/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "061edffe429b7933a2a1a58253e5382da44bfedd9c049a1ad384e6bb561d9dcf"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-029/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-029/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-029/result.json",
+      "size_bytes": 434,
+      "sha256": "9f3e93f7b632e99b072b4157addf2017edd1a99172ab0529aff2df1ad00c9b83"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-029/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-029/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "3f4e8d9ac5499864f2612ddf1be56a2e02d3bd490a1841a9faed78ed4bf4f492"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-029/config.json",
+      "size_bytes": 188,
+      "sha256": "ada70cfd10477d2811a52a2920692eb8ef201c8645bb0132d6e298717c9a0de1"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-068/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "1188464415cfc351cfa40d803ec34054c49ec0fade16dcfa67ce6668f798f506"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-068/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-068/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-068/result.json",
+      "size_bytes": 434,
+      "sha256": "af953b76b9ca413c9411cb268a985e5c39b545f4de45db6951f5989bab326ef5"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-068/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-068/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "1cb1a7db6099bb41ff1de7cf03667abec670cda6fd75914b9a2ec886de5cfd0d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-068/config.json",
+      "size_bytes": 188,
+      "sha256": "1bed2acd8c975d5eb8c523406c1c3909c3d8de4efac96c3ab08aa87c2c987f06"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-071/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "41a2d5bc2fd45ee09047b8022fcf92d46ff161a5e290c9b21242610a60f24fd5"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-071/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-071/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-071/result.json",
+      "size_bytes": 434,
+      "sha256": "1b0388a0986fa8eb417a8c79898dc5ba04c8dfb6896b537cd684c653a7cee09d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-071/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-071/traffic.pcap",
+      "size_bytes": 4064,
+      "sha256": "08eacebb639692feb96b62d87da1eb2347adea6070286084fca13650922aaa4e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-071/config.json",
+      "size_bytes": 188,
+      "sha256": "31d02df757f1f31137759fed9364ef63092fb9e6e7ac10a6f8574a7c2bfbfa31"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-022/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "2351c60d31f76850b0cf93113f889decb4d848ac1aa7419258fc5db4a821b9c7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-022/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-022/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-022/result.json",
+      "size_bytes": 416,
+      "sha256": "727c75ad44f07da09935fb9f179c1b9059ee3fc898ccfe07c1c5bb1926788041"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-022/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-022/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "9e062560005bd52baa323b44bc414a5fb1225eab188ac14c17e94b6a3b15753e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-022/config.json",
+      "size_bytes": 178,
+      "sha256": "7e6c70f9911195554f490e019a98a3683101eff89b3e6eca7f55f29ba5180ec2"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-054/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "c2d5170e4de15e87a6dad7f7330ae4852267d13d86ec14b03c5ebc4cff7c5f27"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-054/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-054/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-054/result.json",
+      "size_bytes": 416,
+      "sha256": "4f4b06e18c2f321510d9a1f2ec7ac8d8ca14c97cc68ea2384aa4192959f5b6f6"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-054/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-054/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "fe659e1c351cdc27325129fab401487e037e7ea0b021d7d62e30b119cffa89ac"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-054/config.json",
+      "size_bytes": 178,
+      "sha256": "f8ec9847e40fb3f3049302ee424b15f213175c1668daab106f5d304a0df60d9e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-030/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "cd3228d44f9b05fbc5d9b34fe2294b851df777930f04b0ff88e5ae031b8cff52"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-030/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-030/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-030/result.json",
+      "size_bytes": 434,
+      "sha256": "1965b381648405e6b4f508e07bc300dbb720c17e55424ec0400675ca1d4fde70"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-030/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-030/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "b4512bf925e35b277b0abf94a22fe6399ca7fa4320db75f58492b566c9a3fe80"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-030/config.json",
+      "size_bytes": 190,
+      "sha256": "cc570200784d63c89ba5e0b42fb54fef23e5485d68a09595e86a48955eae5f29"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-CLASSICAL-001/phase13_runner.log",
+      "size_bytes": 937,
+      "sha256": "92e0ed1c2c79cbc3975920c36ad6ace9249c14c181c388768f754043928d263b"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-CLASSICAL-001/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-CLASSICAL-001/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-CLASSICAL-001/result.json",
+      "size_bytes": 441,
+      "sha256": "2c041e53ac5fb5b76210f5c389bff5b5cdf5789ca5a555e130cd9e15b75d1b8f"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-CLASSICAL-001/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-CLASSICAL-001/traffic.pcap",
+      "size_bytes": 4064,
+      "sha256": "3e0526838a487070e6b59d5e655ab2853758cca50106ab45e59d47c6b97855b6"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-CLASSICAL-001/config.json",
+      "size_bytes": 195,
+      "sha256": "84806cd1a874fb1b13feebd74f1f96daaffe6f720db4eedebb6498b6be54365b"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-019/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "6571c0a9552c9435266da9cde4dad601db94c17bd375ff10586c4e27db0fd783"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-019/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-019/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-019/result.json",
+      "size_bytes": 416,
+      "sha256": "545e46cf1c8d6338c08875437e8625bcaf411b8792b860d57b6dcd28d349e825"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-019/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-019/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "4eca54e775b08e3c7a3dbe173e4e330edfc0d60d94d52f721c7ba6ea3574a1b0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-019/config.json",
+      "size_bytes": 178,
+      "sha256": "1289f7d1250771e940cfa1b906d7675e9c8af15b1f5fead24d1d12b6a6b70a92"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-PQC-001/phase13_runner.log",
+      "size_bytes": 919,
+      "sha256": "9e94093cebca729e2c2df3eb619791c2730dff45fe846d11d67129873782b518"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-PQC-001/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-PQC-001/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-PQC-001/result.json",
+      "size_bytes": 423,
+      "sha256": "f40a437380371895a0ed767fb326d9609f9de58eee9e0a7583d2ff17535b43ee"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-PQC-001/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-PQC-001/traffic.pcap",
+      "size_bytes": 6264,
+      "sha256": "e785f7623e03f0bbb229c1d556a6ffa69da6fd5918f7ce8673f99d389c0e5a36"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-WARMUP-PQC-001/config.json",
+      "size_bytes": 185,
+      "sha256": "ed32b7ab21396f707a033f318edc1c1480303f29359a1a01ef2c1918eb5531c8"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-014/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "9b90577d34bdd327b323897a8a4d69b46d4f0575679dc18221310e402ad6ec7d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-014/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-014/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-014/result.json",
+      "size_bytes": 434,
+      "sha256": "505c70b6d6495de8801b3b48dfbcf2f8d9f566bedee41691be547132adc7174f"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-014/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-014/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "8bb1dd63a81b86e291967a1de31ee428db4835e2934ad7fb53fc2a79e6b56890"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-014/config.json",
+      "size_bytes": 188,
+      "sha256": "b13c70f56fbc9181e88acfa736d07d77f348ffdf8ad9afddd67c7bdd24af0246"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-031/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "303c5023ad37bf0bf29b4d9c3eb5460425a7f696b6868771c1cb15b30eacf9e9"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-031/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-031/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-031/result.json",
+      "size_bytes": 434,
+      "sha256": "69c92ec74714abc4616d95b02f12e08d1a371b790c4ab0b365cae76368be6d05"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-031/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-031/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "2ea67b64a0a435c545bfea3387e6f473b7c1625bcbdbb86544d79efb9f4da6c7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-031/config.json",
+      "size_bytes": 188,
+      "sha256": "5b66cd751079a707b5be5b2e4cd751ed9cc3d79fa50351a221aad2415adda8a9"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-023/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "9cddff4edc9a29eb1d8d956593c3ee7ca8ecddf45e7e6d337e69419cb2df8036"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-023/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-023/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-023/result.json",
+      "size_bytes": 434,
+      "sha256": "8d8c2cef1c7e23220d1333abf883cc83b2f84a1721b6793bf294baefe9bc365c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-023/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-023/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "a7db6aaa51679f58456f820661c91b8be458ceadc3edd898b30a63909ee86e99"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-023/config.json",
+      "size_bytes": 190,
+      "sha256": "faef5a55cbbbb9fcff61d547717712a04e066f341dd0f6802dde76b592c9fddc"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-018/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "53432c5297d8bb83d233c41741dc5fc8d29e6491236ff29940400d3ef3fca574"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-018/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-018/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "8462563dba04d40b770a6904e69048fef2bbef8f403f74f2999c96ce3e82cabe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-018/result.json",
+      "size_bytes": 434,
+      "sha256": "90764e7ba46c595dafca78adda31fe7e9448c49318aa887149325d91e3474dbe"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-018/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-018/traffic.pcap",
+      "size_bytes": 6328,
+      "sha256": "ea43888b532771bcad3ddb82863c716cbb2f317ad0d9537a588287b841f62482"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-018/config.json",
+      "size_bytes": 190,
+      "sha256": "539de534c4410fecc6e1fe0d911df9640538f0e948cef85a72259170b0da1a41"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-006/phase13_runner.log",
+      "size_bytes": 916,
+      "sha256": "3307cc1b50ef48d40737c4dc99d8d261aeef481bf8c83580821905efc8473ad8"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-006/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-006/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-006/result.json",
+      "size_bytes": 434,
+      "sha256": "d7e25ce006f8387205e54942e422f9c37fb72288cc3c9ba7868efacad19e7bd8"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-006/handshake.txt",
+      "size_bytes": 3140,
+      "sha256": "aac70bc548fe1585fe8bf830fa1422ffd73ef9680044637b34901de46257d6a7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-006/traffic.pcap",
+      "size_bytes": 3982,
+      "sha256": "1d10d7f7172f484e0870b8557a960ed468badcb7711d6288ffc70f30bca38530"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-CLASSICAL-006/config.json",
+      "size_bytes": 188,
+      "sha256": "c626569a78781b389098bd5660a1e3b89c20e17962f8f9c52477fdb2facdf194"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-072/phase13_runner.log",
+      "size_bytes": 898,
+      "sha256": "a182e1412aa4b5ee2f6cea1ee98a5877cc0d9b0383510f89d6e6178e243f0696"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-072/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-072/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-072/result.json",
+      "size_bytes": 416,
+      "sha256": "5c86bed571305e4b95a8627a0278228dd4903e349133a4a57069b8379dd5753e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-072/handshake.txt",
+      "size_bytes": 3143,
+      "sha256": "f0ae83e8a43f09af2a4cc3ed0bb870ab758ca4a6657bd7cd749b003fc1a4ab0e"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-072/traffic.pcap",
+      "size_bytes": 6182,
+      "sha256": "d973e8d0f15b7b0fe704807ce3613e65a2e3b931ba3e5b5e5fe17067bd26b5d0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-PQC-072/config.json",
+      "size_bytes": 178,
+      "sha256": "030209938543bf8ed130e18604cbc69291fdf2fd37e63ccaffed54f3e17cdac7"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-039/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "322507e2146f20777d49fbfe950cdc46db978d201bd63aeff67848a77914ed15"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-039/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-039/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-039/result.json",
+      "size_bytes": 434,
+      "sha256": "8ce71bb27830bbb404bd1696f9462b9c40906d3a468422143b3ef8be876d6008"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-039/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-039/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "f2e5a3f263258e1ae9ad8e5feb6c9d37eb4cdf26278166729a3e9f6e1e37de36"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-039/config.json",
+      "size_bytes": 190,
+      "sha256": "d5e8fbd3de26078aa4750617cebf8feb55ac5994145bedbdf549f40f45b19f84"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-064/phase13_runner.log",
+      "size_bytes": 931,
+      "sha256": "511b648772b5057cd6117f1ca40423753221e883ee1a04bc8c4f24382fc1d569"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-064/server.log",
+      "size_bytes": 40,
+      "sha256": "9a9de876cd7235d40eb07e6bc9002c8f2909ca77a9d18c10ddb87aefb88ccb8d"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-064/tcpdump.log",
+      "size_bytes": 162,
+      "sha256": "a82f434a61bde9a76d5a676c829e3c0879066de305f54cff9be7724296bb9585"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-064/result.json",
+      "size_bytes": 434,
+      "sha256": "3a007eabd0ba00863c69211d8529d877b0f75d36d923172d9b2f4ce632ff3b89"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-064/handshake.txt",
+      "size_bytes": 3149,
+      "sha256": "d3dd5b95d2b224aba2e44185cb6f24b37191b79bc259039c957a3bce3704f2f0"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-064/traffic.pcap",
+      "size_bytes": 6246,
+      "sha256": "6656c423aef7ad3e4322aea7ff1c3bebe03da25bf7f7f9c80602eb8d8000e29c"
+    },
+    {
+      "path": "evidence/phase13/sessions/20261125T071004895680Z/runs/P13-20261125T071004895680Z-HYBRID-064/config.json",
+      "size_bytes": 190,
+      "sha256": "6e91e277d95964ce9783ddf3613760f32f378ef880dceffd08f5229e67f33131"
+    },
+    {
+      "path": "evidence/phase12/PHASE12-20261106T211707Z/RUN-0012_assurance.json",
+      "size_bytes": 866,
+      "sha256": "3f390d8e8473fe4b8e8cf48e1b1c6f7384203859812cde18fe5a3a5007090a3d"
+    },
+    {
+      "path": "evidence/phase12/PHASE12-20261106T211707Z/RUN-0008_assurance.json",
+      "size_bytes": 892,
+      "sha256": "bc2208baa4ad2dba0dff26f9f1d302e0d2043c56c8e1f43148255d858b8943d5"
+    },
+    {
+      "path": "evidence/phase12/PHASE12-20261106T211707Z/RUN-0011_assurance.json",
+      "size_bytes": 854,
+      "sha256": "6ef27f7c5365241472b23e3c19d5386d005cc047ab9de7eb32a6376d30e00863"
+    },
+    {
+      "path": "evidence/phase12/PHASE12-20261106T211707Z/RUN-0013_assurance.json",
+      "size_bytes": 970,
+      "sha256": "f515da78330dac37fd6a19d4079a59c860c40cf321168f423f71bb94d8fb9a89"
+    },
+    {
+      "path": "evidence/phase12/PHASE12-20261106T211707Z/RUN-0007_assurance.json",
+      "size_bytes": 888,
+      "sha256": "637ad942f249572848680383f94fb89f2af2ab2fa4ff1da05c81542f59fb5949"
+    },
+    {
+      "path": "evidence/phase12/PHASE12-20261106T211707Z/REVAL-0003_assurance.json",
+      "size_bytes": 1160,
+      "sha256": "a63982eaeee7d7e536b3a6ca30b3b318764e5773a3b72926caf21229a201aeaa"
+    },
+    {
+      "path": "evidence/phase12/PHASE12-20261106T211707Z/REVAL-0001_assurance.json",
+      "size_bytes": 1158,
+      "sha256": "541d820b076b16eedeb126c4fd72f997d318c28c3de76312423fe109b9c4290b"
+    },
+    {
+      "path": "evidence/phase12/PHASE12-20261106T211707Z/RUN-0009_assurance.json",
+      "size_bytes": 904,
+      "sha256": "bfc19f03f11115853e5d86e0c4c718179b8013d0e58d16e6203289bfda8504f5"
+    },
+    {
+      "path": "evidence/phase12/PHASE12-20261106T211707Z/REVAL-0002_assurance.json",
+      "size_bytes": 1157,
+      "sha256": "d051f78cb229ad0eee17bbab2dbc35a258b2187a1b4c2a26768534caac783964"
+    },
+    {
+      "path": "evidence/phase12/PHASE12-20261106T211707Z/RUN-0010_assurance.json",
+      "size_bytes": 850,
+      "sha256": "e5227a86629cbaa840471f0e054569b722fbd039799fa5e03ab7bab49b622220"
+    },
+    {
+      "path": "evidence/phase12/PHASE12-20261106T211707Z/RUN-0014_assurance.json",
+      "size_bytes": 970,
+      "sha256": "775e58746c23b9eb8c7d1b4967f1cd3d23ce2be8b45a42637387cdddb07691e4"
+    },
+    {
+      "path": "evidence/phase12/PHASE12-20261106T211707Z/RUN-0015_assurance.json",
+      "size_bytes": 970,
+      "sha256": "639ba19a672c974eab1826b612ddf1b82543f034924c7fccc8de6534d600fa85"
+    },
+    {
+      "path": "evidence/phase12/PHASE12-20261106T211707Z/phase12_summary.csv",
+      "size_bytes": 864,
+      "sha256": "bb9f0e527c70ae3a751e5917d5b048c64b4a315bcc938deff12841e0f56d8012"
+    }
+  ]
+}

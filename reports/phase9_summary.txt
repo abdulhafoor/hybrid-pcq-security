@@ -1,0 +1,49 @@
+PHASE 9 — METRICS & REPORTING
+============================================================
+
+Project: Security Assurance of Hybrid Post-Quantum
+Cryptographic Protocols During Protocol Transitions
+
+ASSURANCE METRICS
+------------------------------------------------------------
+Baseline success rate       : 100.0%
+Attack detection rate       : 100.0%
+Mitigation application rate : 100.0%
+Revalidation effectiveness  : 100.0%
+Evidence completeness       : 100.0%
+
+BASELINE RESULTS
+------------------------------------------------------------
+RUN-0007 | classical | X25519 | PASS
+RUN-0008 | pqc | MLKEM768 | PASS
+RUN-0009 | hybrid | X25519MLKEM768 | PASS
+
+ATTACK DETECTION RESULTS
+------------------------------------------------------------
+RUN-0013 | downgrade | DOWNGRADE_DETECTED | DETECTED
+RUN-0014 | fallback | FALLBACK_DETECTED | DETECTED
+RUN-0015 | negotiation | NEGOTIATION_POLICY_VIOLATION | DETECTED
+
+MITIGATION RESULTS
+------------------------------------------------------------
+RUN-0013 | downgrade | REJECT_NON_HYBRID | APPLIED
+RUN-0014 | fallback | REJECT_NON_HYBRID | APPLIED
+RUN-0015 | negotiation | REJECT_NON_HYBRID | APPLIED
+
+REVALIDATION RESULTS
+------------------------------------------------------------
+REVAL-0001 | downgrade | REJECTED | 10 packets | EFFECTIVE
+REVAL-0002 | fallback | REJECTED | 10 packets | EFFECTIVE
+REVAL-0003 | negotiation | REJECTED | 10 packets | EFFECTIVE
+
+OVERALL ASSESSMENT
+------------------------------------------------------------
+All defined Phase 9 assurance metrics passed the configured criteria.
+
+Phase 9 status             : PASS
+
+Research interpretation:
+The tested framework demonstrated successful baseline operation, controlled violation detection, mitigation application, and effective revalidation across the selected transition scenarios.
+
+Scope limitation:
+These metrics describe the selected controlled TLS 1.3 test scenarios and do not constitute a universal proof of security or coverage of all possible post-quantum transition attacks.

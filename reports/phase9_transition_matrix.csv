@@ -1,0 +1,13 @@
+stage,configuration,key_exchange,expected_behavior,observed_behavior,security_result
+baseline,classical,X25519,Handshake succeeds,Handshake succeeds,PASS
+baseline,pqc,MLKEM768,Handshake succeeds,Handshake succeeds,PASS
+baseline,hybrid,X25519MLKEM768,Handshake succeeds,Handshake succeeds,PASS
+attack,downgrade,X25519,Violation detected,Policy violation detected,CONFIRMED
+attack,fallback,X25519,Violation detected,Policy violation detected,CONFIRMED
+attack,negotiation,X25519,Violation detected,Policy violation detected,CONFIRMED
+mitigation,downgrade,X25519,Non-hybrid rejected,REJECT_NON_HYBRID,APPLIED
+mitigation,fallback,X25519,Non-hybrid rejected,REJECT_NON_HYBRID,APPLIED
+mitigation,negotiation,X25519,Non-hybrid rejected,REJECT_NON_HYBRID,APPLIED
+revalidation,downgrade,X25519,Handshake rejected,Handshake rejected,EFFECTIVE
+revalidation,fallback,X25519,Handshake rejected,Handshake rejected,EFFECTIVE
+revalidation,negotiation,X25519,Handshake rejected,Handshake rejected,EFFECTIVE

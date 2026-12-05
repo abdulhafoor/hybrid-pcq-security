@@ -1,0 +1,38 @@
+{
+  "policy_version": "1.0",
+  "name": "Hybrid PQC Security Assurance Reporting Policy",
+
+  "inputs": {
+    "baseline_runs": [
+      "RUN-0007",
+      "RUN-0008",
+      "RUN-0009"
+    ],
+    "attack_runs": [
+      "RUN-0013",
+      "RUN-0014",
+      "RUN-0015"
+    ],
+    "revalidation_runs": [
+      "REVAL-0001",
+      "REVAL-0002",
+      "REVAL-0003"
+    ]
+  },
+
+  "metrics": {
+    "baseline_success_rate": true,
+    "attack_detection_rate": true,
+    "mitigation_application_rate": true,
+    "revalidation_effectiveness_rate": true,
+    "evidence_completeness": true,
+    "pcap_statistics": true
+  },
+
+  "reporting": {
+    "generate_json": true,
+    "generate_csv": true,
+    "generate_summary": true,
+    "generate_matrix": true
+  }
+}
